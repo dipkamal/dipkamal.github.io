@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music — Dipkamal Bhusal</title>
+  <meta name="description" content="Guitar, songwriting, and acoustic covers by Dipkamal Bhusal." />
+  <meta name="author" content="Dipkamal Bhusal" />
+  <meta name="theme-color" content="#1B6B63" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B6B63'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%23FFFDF9'%3EDB%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="blog.css" />
+  <style>
+    .music-main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 48px 20px 88px;
+    }
+    @media (min-width: 640px) {
+      .music-main {
+        padding: 68px 28px 104px;
+      }
+    }
+
+    .music-hero {
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--border);
+    }
+    .music-hero h1 {
+      margin: 8px 0 0;
+      font-family: var(--font-display);
+      font-size: clamp(34px, 5vw, 48px);
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: -0.028em;
+      color: var(--ink);
+    }
+    .music-hero h1 em {
+      color: var(--accent-warm);
+    }
+    .music-intro {
+      margin: 16px 0 0;
+      font-size: 16px;
+      line-height: 1.74;
+      color: var(--ink-secondary);
+      max-width: 620px;
+    }
+
+    /* Language Filter Pills */
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 20px;
+      margin-bottom: 18px;
+    }
+    .lang-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .lang-btn {
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--ink-secondary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+    }
+    .lang-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+    .lang-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFDF9;
+    }
+
+    /* Tracklist Section */
+    .tracks-section {
+      padding: 40px 0 36px;
+    }
+    .tracks-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 20px;
+      margin-bottom: 18px;
+    }
+    .tracks-heading {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 400;
+      color: var(--ink);
+    }
+    .tracks-aside {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .track-list {
+      border-top: 1px solid var(--ink);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .track-row {
+      display: grid;
+      grid-template-columns: 36px minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 14px 18px;
+      padding: 18px 10px;
+      border-bottom: 1px solid var(--border-subtle);
+      text-decoration: none;
+      color: inherit;
+      border-radius: 8px;
+      transition: background-color 160ms ease, padding-left 180ms ease;
+    }
+    .track-row:last-child {
+      border-bottom: 0;
+    }
+    .track-row:hover {
+      background: #FBF4E8;
+      padding-left: 16px;
+    }
+
+    .track-play {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(198, 93, 33, 0.45);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-warm);
+      transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+    }
+    .track-row:hover .track-play {
+      background: var(--accent-warm);
+      border-color: var(--accent-warm);
+      color: #FFFDF9;
+    }
+
+    .track-info {
+      min-width: 0;
+    }
+    .track-title {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1.25;
+      color: var(--ink);
+      transition: color 160ms ease;
+    }
+    .track-row:hover .track-title {
+      color: var(--accent-warm);
+    }
+    .track-sub {
+      margin-top: 2px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .track-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+    .track-lang {
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(27, 107, 99, 0.08);
+      color: var(--accent);
+      font-size: 11px;
+    }
+    .track-arrow {
+      color: var(--accent-warm);
+      font-size: 14px;
+      transition: transform 160ms ease;
+    }
+    .track-row:hover .track-arrow {
+      transform: translate(2px, -2px);
+    }
+
+    /* Songwriting / Guitar Note */
+    .music-note {
+      margin-top: 12px;
+      padding: 24px 26px;
+      border-radius: 14px;
+      background: #FBF4E8;
+      border: 1px solid var(--border);
+    }
+    .music-note h2 {
+      margin: 0 0 8px;
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--ink);
+    }
+    .music-note p {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.72;
+      color: var(--ink-secondary);
+    }
+  </style>
+</head>
+<body>
+  <header class="blog-nav">
+    <div class="blog-nav-inner" style="max-width: 820px;">
+      <a href="index.html" class="blog-brand">← Dipkamal Bhusal</a>
+      <nav style="display:flex;gap:18px;font-size:13px;" aria-label="Outside Work">
+        <a href="writing.html" class="blog-back-link">Poetry &amp; Prose</a>
+        <a href="music.html" class="blog-back-link" style="color:var(--accent-warm);font-weight:600;">Music</a>
+        <a href="cinema.html" class="blog-back-link">World Film</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="music-main">
+    <header class="music-hero">
+      <div class="blog-kicker">Outside Work · Music</div>
+      <h1>Guitar, songwriting &amp; <em>covers</em></h1>
+      <p class="music-intro">
+        Away from work, picking up a guitar and singing and writing songs is how I slow down without a screen.
+      </p>
+    </header>
+
+    <section class="tracks-section" aria-labelledby="covers-heading">
+      <div class="tracks-head">
+        <h2 id="covers-heading" class="tracks-heading">Covers on YouTube</h2>
+        <span class="tracks-aside" id="trackCount">61 tracks · opens on YouTube</span>
+      </div>
+
+      <div class="lang-bar">
+        <div class="lang-filters" id="langFilters" role="group" aria-label="Filter songs by language"></div>
+      </div>
+
+      <div id="trackList" class="track-list"></div>
+    </section>
+
+    <section class="music-note">
+      <h2>Writing songs</h2>
+      <p>
+        Most of my own songs start as quiet acoustic chord progressions recorded late at night—melodies and lyrics sketched alongside the poetry and photographs on my <a href="writing.html" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Poetry &amp; Prose</a> page.
+      </p>
+    </section>
+
+    <footer class="blog-footer" style="margin-top:48px;">
+      <div class="blog-colophon">
+        <span>© 2026 Dipkamal Bhusal · Personal views are my own.</span>
+        <a href="index.html">Back to homepage</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // =========================================================================
+    // EASY TO EDIT: Add any new YouTube song/cover at the top of COVERS
+    // Supported languages: "English", "Nepali", "Hindi"
+    // =========================================================================
+    const COVERS = [
+      {
+        title: "Aaoge Jab Tum",
+        subtitle: "Ustad Rashid Khan · Jab We Met",
+        language: "Hindi",
+        url: "https://www.youtube.com/shorts/j2fyA-6GacY"
+      },
+      {
+        title: "Alag Aasmaan",
+        subtitle: "Anuv Jain",
+        language: "Hindi",
+        url: "https://www.youtube.com/shorts/8FpY2Xa0GUM"
+      },
+      {
+        title: "Amie",
+        subtitle: "Damien Rice",
+        language: "English",
+        url: "https://www.youtube.com/shorts/Uj3TKH5a0p0"
+      },
+      {
+        title: "Bade Acche Lagte Hain",
+        subtitle: "Amit Kumar · Balika Badhu",
+        language: "Hindi",
+        url: "https://www.youtube.com/shorts/TOCUE7hk-ms"
+      },
+      {
+        title: "Bhumari",
+        subtitle: "Rachana Dahal",
+        language: "Nepali",
+        url: "https://www.youtube.com/shorts/FTKaYEbIDpE"
+      },
+      {
+        title: "Blowin' in the Wind",
+        subtitle: "Bob Dylan",
+        language: "English",
+        url: "https://www.youtube.com/shorts/mYa8xMsPFko"
+      },
+      {
+        title: "Can't Help Falling in Love",
+        subtitle: "Elvis Presley",
+        language: "English",
+        url: "https://www.youtube.com/shorts/LOfKvwR3FFc"
+      },
+      {
+        title: "Can't Take My Eyes Off You",
+        subtitle: "Frankie Valli",
+        language: "English",
+        url: "https://www.youtube.com/shorts/_NQ7qgNln1A"
+      },
+      {
+        title: "Chan Kithan",
+        subtitle: "Ali Sethi · Punjabi folk",
+        language: "Hindi",
+        url: "https://www.youtube.com/shorts/5YPCKoSJ5lE"
+      },
+      {
+        title: "Chari Udyo Badal Chhuna Laai",
+        subtitle: "Nepali acoustic cover",
+        language: "Nepali",
+        url: "https://www.youtube.com/shorts/kWWmkLeV3tA"
+      },
+      {
+        title: "Dil Lagayein",
+        subtitle: "Ali Sethi",
+        language: "Hindi",
+        url: "https://www.youtube.com/shorts/EMojHqmCVb0"
+      },
+      {
+        title: "Dink's Song (Fare Thee Well)",
+        subtitle: "Traditional · Inside Llewyn Davis",
+        language: "English",
+        url: "https://www.youtube.com/shorts/Shh0rtXhSaw"
+      },
+      {
+        title: "Fly Me to the Moon",
+        subtitle: "Frank Sinatra",
+        language: "English",
+        url: "https://www.youtube.com/shorts/WQ1rjb7WYUU"
+      },
+      {
+        title: "Gaib",
+        subtitle: "Parvaaz",
+        language: "Hindi",
+        url: "https://www.youtube.com/shorts/4xkugxb-QJ0"
+      },
+      {
+        title: "Ghar",
+        subtitle: "Piyush Mishra",
+        language: "Hindi",
+        url: "https://www.youtube.com/watch?v=InenzknC7II"
+      },
+      {
+        title: "Ghar",
+        subtitle: "Hindi acoustic cover",
+        language: "Hindi",
+        url: "https://www.youtube.com/shorts/K4myCd2RMEY"
+      },
+      {
+        title: "Gurasai Fulyo",
+        subtitle: "1974 AD",
+        language: "Nepali",
+        url: "https://www.youtube.com/shorts/u30XJoT6aHY"
+      },
+      {
+        title: "Hallelujah",
+        subtitle: "Leonard Cohen",
+        language: "English",
+        url: "https://www.youtube.com/shorts/5SpWB87O414"
+      },
+      {
+        title: "Hataridai Batasidai",
+        subtitle: "Sajjan Raj Vaidya",
+        language: "Nepali",
+        url: "https://www.youtube.com/shorts/8PJmpFIrGrs"
+      },
+      {
+        title: "I Remember Everything",
+        subtitle: "English acoustic cover",
+        language: "English",
+        url: "https://www.youtube.com/shorts/YGU-Ut5WubE"
+      },
+      {
+        title: "In My Life",
+        subtitle: "The Beatles",
+        language: "English",
+        url: "https://www.youtube.com/shorts/Il99nhUogyo"
+      },
+      {
+        title: "Jo Bhi Main",
+        subtitle: "Mohit Chauhan · Rockstar",
+        language: "Hindi",
+        url: "https://www.youtube.com/watch?v=ELrzapJcdsY"
+      },
+      {
+        title: "Koi Mil Gaya",
+        subtitle: "Kuch Kuch Hota Hai",
+        language: "Hindi",
+        url: "https://www.youtube.com/shorts/vceEJSOcC6k"
+      },
+      {
+        title: "Kun Faya Kun",
+        subtitle: "A.R. Rahman · Rockstar",
+        language: "Hindi",
+        url: "https://www.youtube.com/watch?v=3Lt-OlUSXtk"
+      },
+      {
+        title: "Leaving on a Jet Plane",
+        subtitle: "John Denver",
+        language: "English",
+        url: "https://www.youtube.com/shorts/z_eSYvJnZ30"
+      },
+      {
+        title: "Lolayeka Ti Thula",
+        subtitle: "Ghulam Ali",
+        language: "Nepali",
+        url: "https://www.youtube.com/watch?v=kXDHUcC5ZbQ"
+      },
+      {
+        title: "Love Me Like You Used To",
+        subtitle: "Lord Huron",
+        language: "English",
+        url: "https://www.youtube.com/shorts/SssQfl9AgE4"
+      },
+      {
+        title: "Love Minus Zero",
+        subtitle: "Bob Dylan",
+        language: "English",
+        url: "https://www.youtube.com/shorts/NkBhlG9FxtI"
+      },
+      {
+        title: "Ma Kahi Katai Haraye Vane",
+        subtitle: "Bhakta Raj Acharya",
+        language: "Nepali",
+        url: "https://www.youtube.com/watch?v=ZJhfWZER4Xg"
+      },
+      {
+        title: "Ma Ta Door Dekhi Aaye",
+        subtitle: "Deep Shrestha",
+        language: "Nepali",
+        url: "https://www.youtube.com/watch?v=_qD1qoFVog4"
+      },
+      {
+        title: "Make You Feel My Love",
+        subtitle: "Bob Dylan",
+        language: "English",
+        url: "https://www.youtube.com/shorts/N8cmJ3svmCo"
+      },
+      {
+        title: "Mayalu Le",
+        subtitle: "1974 AD",
+        language: "Nepali",
+        url: "https://www.youtube.com/watch?v=nv-xGSerxpc"
+      },
+      {
+        title: "Moon River",
+        subtitle: "Henry Mancini · Breakfast at Tiffany's",
+        language: "English",
+        url: "https://www.youtube.com/shorts/enM91VanSP4"
+      },
+      {
+        title: "Na Mana Laja Yestari",
+        subtitle: "Prem Dhoj Pradhan",
+        language: "Nepali",
+        url: "https://www.youtube.com/shorts/ImUHwzv8ZaM"
+      },
+      {
+        title: "Namuna",
+        subtitle: "Sabin Rai",
+        language: "Nepali",
+        url: "https://www.youtube.com/shorts/rGyPdZEE7m4"
+      },
+      {
+        title: "Namuna (Jam Video)",
+        subtitle: "Sabin Rai",
+        language: "Nepali",
+        url: "https://www.youtube.com/watch?v=v2E_G72YnWM"
+      },
+      {
+        title: "Prasnaharu",
+        subtitle: "Original song",
+        language: "Nepali",
+        url: "https://www.youtube.com/watch?v=KM_7eO6MOnc"
+      },
+      {
+        title: "Que Sera, Sera",
+        subtitle: "Doris Day",
+        language: "English",
+        url: "https://www.youtube.com/shorts/WrUl9qvdJo4"
+      },
+      {
+        title: "Ranjish Hi Sahi",
+        subtitle: "Mehdi Hassan · Ali Sethi",
+        language: "Hindi",
+        url: "https://www.youtube.com/watch?v=VK6jMv8XSnY"
+      },
+      {
+        title: "Remember Me",
+        subtitle: "Bob Dylan",
+        language: "English",
+        url: "https://www.youtube.com/shorts/BUDZh2xS8g8"
+      },
+      {
+        title: "Saathi",
+        subtitle: "Adrian Pradhan",
+        language: "Nepali",
+        url: "https://www.youtube.com/shorts/JAzM7ybtlD0"
+      },
+      {
+        title: "Samjhinu Hai",
+        subtitle: "Aastha Tamang Maskey",
+        language: "Nepali",
+        url: "https://www.youtube.com/shorts/03b5JO7mkb8"
+      },
+      {
+        title: "Somewhere Only We Know",
+        subtitle: "Keane",
+        language: "English",
+        url: "https://www.youtube.com/shorts/HBpLQANuNqE"
+      },
+      {
+        title: "Such a Simple Thing",
+        subtitle: "Ray LaMontagne",
+        language: "English",
+        url: "https://www.youtube.com/shorts/xLjCVMyJPSs"
+      },
+      {
+        title: "Sweet Child O' Mine",
+        subtitle: "Guns N' Roses",
+        language: "English",
+        url: "https://www.youtube.com/shorts/9zI10kEGSGQ"
+      },
+      {
+        title: "Sweet Dream",
+        subtitle: "English acoustic cover",
+        language: "English",
+        url: "https://www.youtube.com/shorts/a_NIDS0pAMo"
+      },
+      {
+        title: "Tadha Tadha",
+        subtitle: "Nepali acoustic cover",
+        language: "Nepali",
+        url: "https://www.youtube.com/watch?v=1U8ij1-E0Qg"
+      },
+      {
+        title: "Tauba Tumhare Yeh Ishare",
+        subtitle: "Chalte Chalte",
+        language: "Hindi",
+        url: "https://www.youtube.com/shorts/utGDyx2ncm8"
+      },
+      {
+        title: "Tere Hawaale",
+        subtitle: "Arijit Singh & Shilpa Rao · Laal Singh Chaddha",
+        language: "Hindi",
+        url: "https://www.youtube.com/shorts/F79v_KoTG1w"
+      },
+      {
+        title: "The Blower's Daughter",
+        subtitle: "Damien Rice",
+        language: "English",
+        url: "https://www.youtube.com/shorts/sAxqH8_XtGU"
+      },
+      {
+        title: "The Long and Winding Road",
+        subtitle: "The Beatles",
+        language: "English",
+        url: "https://www.youtube.com/shorts/MV5Nhyxcixo"
+      },
+      {
+        title: "The Moon Song",
+        subtitle: "Karen O · Her",
+        language: "English",
+        url: "https://www.youtube.com/shorts/eCnSsnlUfaQ"
+      },
+      {
+        title: "The Professor",
+        subtitle: "Damien Rice",
+        language: "English",
+        url: "https://www.youtube.com/watch?v=sG0nGhz3i8Q"
+      },
+      {
+        title: "Timilai Vulne Kasam",
+        subtitle: "Original song",
+        language: "Nepali",
+        url: "https://www.youtube.com/watch?v=rvmGk-5pLAI"
+      },
+      {
+        title: "What a Wonderful World",
+        subtitle: "Louis Armstrong",
+        language: "English",
+        url: "https://www.youtube.com/shorts/RVIk--bjWD8"
+      },
+      {
+        title: "When You're Gone",
+        subtitle: "English acoustic cover",
+        language: "English",
+        url: "https://www.youtube.com/watch?v=PaY2ig8tAdM"
+      },
+      {
+        title: "Where Does the Time Go",
+        subtitle: "A Great Big World",
+        language: "English",
+        url: "https://www.youtube.com/shorts/NDPxE7VVUNU"
+      },
+      {
+        title: "Yeh Jo Halka Halka Suroor",
+        subtitle: "Nusrat Fateh Ali Khan",
+        language: "Hindi",
+        url: "https://www.youtube.com/shorts/ijgKkOhU5ok"
+      },
+      {
+        title: "Yesterday",
+        subtitle: "The Beatles",
+        language: "English",
+        url: "https://www.youtube.com/shorts/Zo4aR8H9oFk"
+      },
+      {
+        title: "Yo Jindagani",
+        subtitle: "Nepathya",
+        language: "Nepali",
+        url: "https://www.youtube.com/watch?v=Dy55KlOguds"
+      },
+      {
+        title: "Yo Man Ta Mero Nepali Ho",
+        subtitle: "1974 AD",
+        language: "Nepali",
+        url: "https://www.youtube.com/shorts/S_fQKAHCJak"
+      }
+    ];
+
+    let activeLang = "All";
+    const languages = ["All", "English", "Nepali", "Hindi"];
+    const filtersEl = document.getElementById("langFilters");
+    const container = document.getElementById("trackList");
+    const countEl = document.getElementById("trackCount");
+
+    function renderFilters() {
+      filtersEl.innerHTML = languages.map((lang) => {
+        const count = lang === "All" ? COVERS.length : COVERS.filter((t) => t.language === lang).length;
+        return `<button type="button" class="lang-btn ${activeLang === lang ? "active" : ""}" data-lang="${lang}">${lang} (${count})</button>`;
+      }).join("");
+
+      filtersEl.querySelectorAll("[data-lang]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeLang = btn.dataset.lang;
+          render();
+        });
+      });
+    }
+
+    function render() {
+      renderFilters();
+      const filtered = (activeLang === "All" ? COVERS : COVERS.filter((t) => t.language === activeLang))
+        .slice()
+        .sort((a, b) => a.title.localeCompare(b.title, "en", { sensitivity: "base" }));
+      countEl.textContent = `${filtered.length} ${filtered.length === 1 ? "track" : "tracks"} · opens on YouTube`;
+
+      container.innerHTML = filtered.map((track) => `
+        <a href="${track.url}" target="_blank" rel="noopener" class="track-row">
+          <span class="track-play" aria-hidden="true">
+            <svg width="11" height="12" viewBox="0 0 11 12" fill="none">
+              <path d="M1.5 1.3L9.8 6L1.5 10.7V1.3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <div class="track-info">
+            <div class="track-title">${track.title}</div>
+            <div class="track-sub">${track.subtitle}</div>
+          </div>
+          <span class="track-right">
+            <span class="track-lang">${track.language}</span>
+            <span class="track-arrow" aria-hidden="true">↗</span>
+          </span>
+        </a>
+      `).join("");
+    }
+
+    render();
+  </script>
+</body>
+</html>

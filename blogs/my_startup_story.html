@@ -1,112 +1,41 @@
 <!DOCTYPE html>
-<html lang="en-us">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dipkamal Blogs</title>
-  <link rel="stylesheet" href="../assets/wowchemy.0f229d4b7ebad1917a9a357cba2effab.css">
-  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-  <style>
-    body { font-family: Arial, sans-serif; font-size: 18px; }
-    .container-xl { max-width: 1140px; margin: 0 auto; padding: 0 15px; }
-    .col-lg-8 { width: 100%; max-width: 800px; margin: 0 auto; }
-    h1, h2, h3, h4, h5, h6 { font-family: Arial, sans-serif; font-weight: bold; }
-    h1 { font-size: 45px; font-weight: bold; }
-    h2 { font-size: 36px; }
-    h3 { font-size: 28px; }
-    h4 { font-size: 24px; }
-    p { text-align: justify; }
-    .blue { color: rgb(72, 72, 193); }
-    .red { color: red; }
-    img { max-width: 100%; height: auto; }
-    figcaption { text-align: center; font-style: italic; }
-    
-    /* Collapsible TOC styles */
-    .collapsible {
-      background-color: #f1f1f1;
-      cursor: pointer;
-      padding: 18px;
-      width: 100%;
-      border: none;
-      text-align: left;
-      outline: none;
-      font-size: 15px;
-    }
-    .active, .collapsible:hover {
-      background-color: #ddd;
-    }
-    .content {
-      padding: 0 18px;
-      display: none;
-      overflow: hidden;
-      background-color: #f9f9f9;
-    }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Startup Story — Dipkamal Bhusal</title>
+  <meta name="description" content="My Startup Story — essay by Dipkamal Bhusal." />
+  <meta name="author" content="Dipkamal Bhusal" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161513'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%23F7F5F0'%3EDB%3C/text%3E%3C/svg%3E" />
 
-    .toc-list {
-      list-style-type: none;
-      counter-reset: section;
-      padding-left: 0;
-    }
-    .toc-list > li {
-      counter-increment: section;
-    }
-    .toc-list > li::before {
-      content: counter(section) ". ";
-    }
-    .toc-list > li > ol {
-      list-style-type: none;
-      counter-reset: subsection;
-      padding-left: 20px;
-    }
-    .toc-list > li > ol > li {
-      counter-increment: subsection;
-    }
-    .toc-list > li > ol > li::before {
-      content: counter(section) "." counter(subsection) " ";
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../blog.css" />
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 </head>
-
 <body>
-  <div>
-    <script src="assets/wowchemy-init.min.ec9d49ca50e4b80bdb08f0417a28ed84.js"></script>
-    <div class="page-header header--fixed">
-      <header>
-        <nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
-          <!-- make the navbar fit in the middle 8 columns out of 12. And make all the list items align to the right -->
-          <div class="container-xl col-lg-8">
-            <div class="d-none d-lg-inline-flex"><a class="navbar-brand" href="https://dipkamal.github.io/">Dipkamal Bhusal</a></div><button type="button" class="navbar-toggler" data-toggle="collapse"
-              data-target="#navbar-content" aria-controls="navbar-content" aria-expanded="false"
-              aria-label="Toggle navigation">
-              <span><i class="fas fa-bars"></i></span></button>
-            <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none"><a class="navbar-brand"
-                href="https://dipkamal.github.io/">Dipkamal Bhusal</a></div>
-            <!-- <div class="navbar-collapse main-menu-item collapse justify-content-end" id="navbar-content">
-              <ul class="navbar-nav d-md-inline-flex">
-                <li class="nav-item"><a class="nav-link active" href="#about"
-                    data-target="#about"><span>About me</span></a></li>
-                <li class="nav-item"><a class="nav-link" href="#featured"
-                    data-target="#featured"><span>Research</span></a></li>
-                <li class="nav-item"><a class="nav-link" href="#blogs"
-                    data-target="#blogs"><span>Blogs</span></a></li>
-              </ul>
-            </div> -->
-          </div>
-        </nav>
-      </header>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <header class="blog-nav">
+    <div class="blog-nav-inner">
+      <a href="../index.html" class="blog-brand">← Dipkamal Bhusal</a>
+      <a href="../writing.html" class="blog-back-link">All Writing</a>
     </div>
-  <div class="container-xl">
-    <div class="col-lg-8">
-      <header>
+  </header>
+
+  <main class="blog-main">
+    <article>
+      <header class="blog-header">
+        <div class="blog-kicker">Entrepreneurship</div>
         <h1>My Startup Story</h1>
-        <p style="color: gray;">October 12, 2024</p>
+        <p class="blog-meta">October 12, 2024 · 5 min read</p>
       </header>
-          
-      <div class="text-center">
+
+      <div class="blog-content">
+<div class="text-center">
         <img src="../assets/images/blogs/paaila/featured.jpeg" alt="Paaila startup story of Dipkamal" class="img-fluid" style="max-width: 100%; height: auto; margin-bottom:20px;">
-        <!-- <p class="figure-caption">Figure 1: Animation illustrating the continuous morphing of distribution p₀ to pₜ.</p> -->
-      </div>
+        </div>
 
       <p>Upon graduating as an engineer in Nepal from Pulchowk Campus (still regarded as the most prestigious campus for engineering), two distinct life paths emerge: a) securing a government job, or b) 
       pursuing higher studies in the USA. In 2016, the 069BEX batch of electronics and communication engineering found themselves grappling with this very dilemma. Uncertain about our future and feeling 
@@ -188,24 +117,36 @@
     <p>However, the journey was not without its share of obstacles. Co-founder departures, internal challenges, and financial hurdles tested our resilience. 
     There were a few things we could have done differently that would have changed the course of our company. But I do not regret or lament my time spent at Paaila. 
     Someday, I will write another chapter on lessons learned from this unforgettable experience.</p>
+      </div>
+    </article>
 
+    <footer class="blog-footer">
+      <nav class="blog-pager" aria-label="More essays"><a href="understanding_NMF.html" class="pager-link"><span class="pager-label">← Newer</span><span class="pager-title">Understanding Non-negative Matrix Factorization</span></a><a href="xai_intro.html" class="pager-link pager-link--next"><span class="pager-label">Older →</span><span class="pager-title">A Brief Introduction to Explainable AI (XAI)</span></a></nav>
+      <div class="blog-colophon">
+        <span>© 2026 Dipkamal Bhusal · Personal views are my own.</span>
+        <a href="../index.html">Back to homepage</a>
+      </div>
+    </footer>
+  </main>
 
-  <script src="../assets/wowchemy.min.e8ee06ba8371980ffde659871dd593b0.js"></script>
   <script>
-    var coll = document.getElementsByClassName("collapsible");
-    var i;
-
-    for (i = 0; i < coll.length; i++) {
-      coll[i].addEventListener("click", function() {
-        this.classList.toggle("active");
-        var content = this.nextElementSibling;
-        if (content.style.display === "block") {
-          content.style.display = "none";
-        } else {
-          content.style.display = "block";
-        }
+    (function () {
+      var bar = document.getElementById("readingProgress");
+      if (bar) {
+        window.addEventListener("scroll", function () {
+          var h = document.documentElement;
+          var denom = h.scrollHeight - h.clientHeight;
+          bar.style.width = denom > 0 ? Math.min(100, (window.scrollY / denom) * 100) + "%" : "0%";
+        }, { passive: true });
+      }
+      document.querySelectorAll(".collapsible").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          btn.classList.toggle("active");
+          var panel = btn.nextElementSibling;
+          if (panel) panel.style.display = panel.style.display === "block" ? "none" : "block";
+        });
       });
-    }
+    })();
   </script>
 </body>
 </html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poetry &amp; Prose — Dipkamal Bhusal</title>
+  <meta name="description" content="Poetry, prose, and photographs by Dipkamal Bhusal." />
+  <meta name="author" content="Dipkamal Bhusal" />
+  <meta name="theme-color" content="#1B6B63" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B6B63'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%23FFFDF9'%3EDB%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="blog.css" />
+  <style>
+    .index-main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px 88px;
+    }
+    @media (min-width: 640px) {
+      .index-main {
+        padding: 68px 28px 104px;
+      }
+    }
+
+    .page-intro {
+      margin-bottom: 48px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .page-intro h1 {
+      margin: 8px 0 0;
+      font-family: var(--font-display);
+      font-size: clamp(34px, 5vw, 48px);
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: -0.028em;
+      color: var(--ink);
+    }
+    .page-intro p {
+      margin: 14px 0 0;
+      font-size: 16px;
+      line-height: 1.72;
+      color: var(--ink-secondary);
+      max-width: 580px;
+    }
+
+    .group-section {
+      margin-bottom: 52px;
+    }
+    .group-label {
+      margin: 0 0 14px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent-warm);
+    }
+
+    .entry-list {
+      border-top: 1px solid var(--ink);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .entry-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--border-subtle);
+      text-decoration: none;
+      color: inherit;
+      transition: padding-left 160ms ease;
+    }
+    .entry-row:last-child {
+      border-bottom: 0;
+    }
+    @media (min-width: 640px) {
+      .entry-row {
+        flex-direction: row;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 24px;
+      }
+    }
+    .entry-row:hover {
+      padding-left: 6px;
+    }
+    .entry-title {
+      font-family: var(--font-display);
+      font-size: 20px;
+      color: var(--ink);
+      transition: color 160ms ease;
+    }
+    .entry-row:hover .entry-title {
+      color: var(--accent-warm);
+    }
+    .entry-desc {
+      margin-top: 3px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+    .entry-meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+  </style>
+</head>
+<body>
+  <header class="blog-nav">
+    <div class="blog-nav-inner" style="max-width: 780px;">
+      <a href="index.html" class="blog-brand">← Dipkamal Bhusal</a>
+      <nav style="display:flex;gap:18px;font-size:13px;" aria-label="Outside Work">
+        <a href="writing.html" class="blog-back-link" style="color:var(--accent-warm);font-weight:600;">Poetry &amp; Prose</a>
+        <a href="music.html" class="blog-back-link">Music</a>
+        <a href="cinema.html" class="blog-back-link">World Film</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="index-main">
+    <header class="page-intro">
+      <div class="blog-kicker">Outside Work · Writing</div>
+      <h1>Poetry &amp; Prose</h1>
+      <p>
+        A collection of personal reflections and thoughts.
+      </p>
+    </header>
+
+    <!-- Essays -->
+    <section class="group-section" aria-labelledby="essays-heading">
+      <h2 id="essays-heading" class="group-label">Essays</h2>
+      <div class="entry-list">
+        <a href="essays/where-we-go-next.html" class="entry-row">
+          <div>
+            <div class="entry-title">Where We Go Next</div>
+            <div class="entry-desc">On intelligence, evolution, silicon minds, and the public reckoning frontier AI demands.</div>
+          </div>
+          <div class="entry-meta">Essay →</div>
+        </a>
+        <a href="essays/a-single-step.html" class="entry-row">
+          <div>
+            <div class="entry-title">A Single Step</div>
+            <div class="entry-desc">Five years after Pulchowk Campus co-founding Paaila Technology in Kathmandu.</div>
+          </div>
+          <div class="entry-meta">Essay →</div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Poetry (Each poem opens its own dedicated Photo + Verse page in poetry/) -->
+    <section class="group-section" aria-labelledby="poetry-heading">
+      <h2 id="poetry-heading" class="group-label">Poetry</h2>
+      <!--
+        TO ADD A NEW POEM:
+        1. Copy poetry/_template.html to poetry/<your-slug>.html and add your photo + verse.
+        2. Add one <a class="entry-row"> link below.
+      -->
+      <div class="entry-list">
+        <a href="poetry/in-stillness-seasons-change.html" class="entry-row">
+          <div>
+            <div class="entry-title">Perhaps, it’s alright.</div>
+            <div class="entry-desc">In stillness, seasons change. All memories are necessary to survive in the winter.</div>
+          </div>
+          <div class="entry-meta">Poetry →</div>
+        </a>
+        <a href="poetry/the-windows-open.html" class="entry-row">
+          <div>
+            <div class="entry-title">An endless stretch of time</div>
+            <div class="entry-desc">The windows open to an endless stretch of time, where seasons shift but hours stand still.</div>
+          </div>
+          <div class="entry-meta">Poetry →</div>
+        </a>
+        <a href="poetry/i-can-fill-a-cup.html" class="entry-row">
+          <div>
+            <div class="entry-title">Why are the cups empty?</div>
+            <div class="entry-desc">I can fill a cup with all the love I have ever received, and another with all I have ever given.</div>
+          </div>
+          <div class="entry-meta">Poetry →</div>
+        </a>
+        <a href="poetry/in-the-dimly-lit-piano-bar.html" class="entry-row">
+          <div>
+            <div class="entry-title">Are you okay?</div>
+            <div class="entry-desc">In the dimly lit piano bar, a singer plays Van Morrison’s Brown Eyed Girl.</div>
+          </div>
+          <div class="entry-meta">Poetry →</div>
+        </a>
+        <a href="poetry/i-drink-my-guinness.html" class="entry-row">
+          <div>
+            <div class="entry-title">Today, tomorrow and forever</div>
+            <div class="entry-desc">I drink my Guinness the way I drink my memories, bitter on the tongue.</div>
+          </div>
+          <div class="entry-meta">Poetry →</div>
+        </a>
+        <a href="poetry/a-new-year-awaits.html" class="entry-row">
+          <div>
+            <div class="entry-title">For a new year</div>
+            <div class="entry-desc">A new year awaits: an untraveled road, an unvisited town, unspilled ink resting in quiet hands.</div>
+          </div>
+          <div class="entry-meta">Poetry →</div>
+        </a>
+        <a href="poetry/on-the-snow-covered-patio.html" class="entry-row">
+          <div>
+            <div class="entry-title">What makes you write?</div>
+            <div class="entry-desc">On the snow-covered patio of a downtown bar, where they play ABBA every week like a prayer.</div>
+          </div>
+          <div class="entry-meta">Poetry →</div>
+        </a>
+        <a href="poetry/a-quiet-rainy-afternoon.html" class="entry-row">
+          <div>
+            <div class="entry-title">A quiet rainy afternoon</div>
+            <div class="entry-desc">Brings a hush of thoughts, long-lost memories, long-awaited desires.</div>
+          </div>
+          <div class="entry-meta">Poetry →</div>
+        </a>
+        <a href="poetry/you-bid-goodbye-to-a-place.html" class="entry-row">
+          <div>
+            <div class="entry-title">Where to now?</div>
+            <div class="entry-desc">You bid goodbye to a place, just to arrive somewhere new.</div>
+          </div>
+          <div class="entry-meta">Poetry →</div>
+        </a>
+        <a href="poetry/waiting-is-a-tricky-thing-to-do.html" class="entry-row">
+          <div>
+            <div class="entry-title">Waiting</div>
+            <div class="entry-desc">Waiting is a tricky thing to do, like waiting for tomorrow.</div>
+          </div>
+          <div class="entry-meta">Poetry →</div>
+        </a>
+        <a href="poetry/it-is-the-thing-we-reach-for.html" class="entry-row">
+          <div>
+            <div class="entry-title">We are only ever visitors in one another’s seasons.</div>
+            <div class="entry-desc">It is the thing we reach for and cannot hold, and the thing in our palms we never asked to keep.</div>
+          </div>
+          <div class="entry-meta">Poetry →</div>
+        </a>
+        <a href="poetry/once-you-leave-home.html" class="entry-row">
+          <div>
+            <div class="entry-title">Long lost</div>
+            <div class="entry-desc">Once you leave home, the door locks itself. You cannot go back.</div>
+          </div>
+          <div class="entry-meta">Poetry →</div>
+        </a>
+        <a href="poetry/we-bloom-in-the-spring.html" class="entry-row">
+          <div>
+            <div class="entry-title">Tread lightly</div>
+            <div class="entry-desc">We bloom in the spring, temporarily, until the seasons change.</div>
+          </div>
+          <div class="entry-meta">Poetry →</div>
+        </a>
+        <a href="poetry/am-i-time-or-a-wave.html" class="entry-row">
+          <div>
+            <div class="entry-title">Who am I?</div>
+            <div class="entry-desc">Am I time or a wave? Am I fate's intricate web?</div>
+          </div>
+          <div class="entry-meta">Poetry →</div>
+        </a>
+      </div>
+    </section>
+
+    <footer class="blog-footer" style="margin-top:48px;">
+      <div class="blog-colophon">
+        <span>© 2026 Dipkamal Bhusal · Personal views are my own.</span>
+        <a href="index.html">Back to homepage</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

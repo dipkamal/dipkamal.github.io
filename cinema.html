@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Film — Dipkamal Bhusal</title>
+  <meta name="description" content="A growing film log of world cinema and personal notes by Dipkamal Bhusal." />
+  <meta name="author" content="Dipkamal Bhusal" />
+  <meta name="theme-color" content="#1B6B63" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B6B63'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%23FFFDF9'%3EDB%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="blog.css" />
+  <style>
+    .film-main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px 88px;
+    }
+    @media (min-width: 640px) {
+      .film-main {
+        padding: 68px 28px 104px;
+      }
+    }
+
+    .film-hero {
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+    .film-hero h1 {
+      margin: 8px 0 0;
+      font-family: var(--font-display);
+      font-size: clamp(34px, 5vw, 48px);
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: -0.028em;
+      color: var(--ink);
+    }
+    .film-hero h1 em {
+      color: var(--accent-warm);
+    }
+    .film-intro {
+      margin: 14px 0 0;
+      font-size: 16px;
+      line-height: 1.74;
+      color: var(--ink-secondary);
+      max-width: 600px;
+    }
+
+    .film-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 28px 0 14px;
+      border-bottom: 1px solid var(--ink);
+    }
+    .film-count {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+    .film-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .film-filter-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 150ms ease;
+    }
+    .film-filter-btn:hover {
+      color: var(--ink);
+      background: var(--bg-inset);
+    }
+    .film-filter-btn.active {
+      background: #FDF2E6;
+      color: var(--accent-warm);
+      border-color: rgba(198, 93, 33, 0.25);
+      font-weight: 600;
+    }
+
+    .film-list {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .film-entry {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border-subtle);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .film-entry:last-child {
+      border-bottom: 0;
+    }
+    @media (min-width: 640px) {
+      .film-entry {
+        grid-template-columns: 132px minmax(0, 1fr);
+        gap: 24px;
+        align-items: baseline;
+      }
+    }
+
+    .film-side {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      display: flex;
+      gap: 10px;
+    }
+    @media (min-width: 640px) {
+      .film-side {
+        flex-direction: column;
+        gap: 3px;
+      }
+    }
+    .film-country {
+      color: var(--accent);
+      font-weight: 500;
+    }
+    .film-watched {
+      color: var(--ink-muted);
+    }
+
+    .film-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 400;
+      line-height: 1.22;
+      color: var(--ink);
+    }
+    .film-credits {
+      margin: 4px 0 0;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--accent-warm);
+    }
+    .film-thought {
+      margin: 12px 0 0;
+      font-size: 15px;
+      line-height: 1.76;
+      color: var(--ink-secondary);
+      max-width: 580px;
+    }
+  </style>
+</head>
+<body>
+  <header class="blog-nav">
+    <div class="blog-nav-inner" style="max-width: 780px;">
+      <a href="index.html" class="blog-brand">← Dipkamal Bhusal</a>
+      <nav style="display:flex;gap:18px;font-size:13px;" aria-label="Outside Work">
+        <a href="writing.html" class="blog-back-link">Poetry &amp; Prose</a>
+        <a href="music.html" class="blog-back-link">Music</a>
+        <a href="cinema.html" class="blog-back-link" style="color:var(--accent-warm);font-weight:600;">World Film</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="film-main">
+    <header class="film-hero">
+      <div class="blog-kicker">Outside Work · Cinema</div>
+      <h1>World <em>Film</em></h1>
+      <p class="film-intro">
+        A running notebook of films from around the world that stayed with me.
+      </p>
+    </header>
+
+    <div class="film-toolbar">
+      <div id="filmCount" class="film-count">Film log</div>
+      <div id="filmFilters" class="film-filters" role="group" aria-label="Filter films by language"></div>
+    </div>
+
+    <section id="filmList" class="film-list" aria-label="Film entries"></section>
+
+    <footer class="blog-footer" style="margin-top: 48px;">
+      <div class="blog-colophon">
+        <span>© 2026 Dipkamal Bhusal · Always glad to trade film recommendations.</span>
+        <a href="index.html">Back to homepage</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // =========================================================================
+    // EASY TO GROW: Add a new movie at the top of this array whenever you watch
+    // a film you loved. No extra HTML files needed.
+    // =========================================================================
+    const FILMS = [
+      {
+        title: "Lucky",
+        director: "John Carroll Lynch",
+        year: "2017",
+        language: "English",
+        watched: "",
+        note: "We have to learn to accept the ultimate truth. The truth is that it’s all going to go away. And nobody is in charge."
+      },
+      {
+        title: "Carolina Caroline",
+        director: "Adam Carter Rehmeier",
+        year: "2025",
+        language: "English",
+        watched: "Nov 2026",
+        note: "Some connections are meant to show you who you are and where you ought to be—even if you destroy yourself in the process, because maybe that was all you ever wanted. Elevated by a phenomenal soundtrack that pulses through every scene."
+      },
+      {
+        title: "Slow West",
+        director: "John Maclean",
+        year: "2015",
+        language: "English",
+        watched: "Nov 2026",
+        note: "Raw and visually breathtaking. Slow West quietly subverts classic western tropes, capturing both the cruelty and fragile beauty of life—driven by the stark truth that love is universal, just like death."
+      },
+      {
+        title: "Main Vaapas Aaunga",
+        director: "Imtiaz Ali",
+        year: "2026",
+        language: "Hindi",
+        watched: "2026",
+        note: "In a world where love and connections often feel fleeting, Main Vaapas Aaunga is a quiet reminder that some anchors never move. The struggle is real, yet deep down some things—like who you truly want—never change. A deeply felt, poetic film."
+      },
+      {
+        title: "Sentimental Value",
+        director: "Joachim Trier",
+        year: "2025",
+        language: "Norwegian",
+        watched: "Feb 2026",
+        note: "Two sisters, Nora and Agnes, reunite with their estranged filmmaker father; when he asks Nora to star in his next movie, she turns him down while wrestling with her own life. What unfolds is a rich, seemingly effortless exploration of childhood wounds and adult missteps."
+      },
+      {
+        title: "Train Dreams",
+        director: "Clint Bentley",
+        year: "2025",
+        language: "English",
+        watched: "Feb 2026",
+        note: "An ordinary story of an ordinary man in early twentieth-century America who witnesses both extraordinary beauty and quiet brutality—experiencing love, grief, and heartbreak. It moves like a meditation on human resilience, and easily stands among the finest films of 2025."
+      },
+      {
+        title: "Marty Supreme",
+        director: "Josh Safdie",
+        year: "2025",
+        language: "English",
+        watched: "Feb 2026",
+        note: "A gripping, electric portrait of a dreamer—part sports saga, part relentless chase for identity and ambition. Brilliantly paced inside a frantic, breathless world; you end up loving every single frame."
+      },
+      {
+        title: "One Battle After Another",
+        director: "Paul Thomas Anderson",
+        year: "2025",
+        language: "English",
+        watched: "Feb 2026",
+        note: "A sharp, hard-hitting political statement driven by frantic pacing and extraordinary cinematography that keeps you hooked from opening frame to credits. The kind of dense, confident filmmaking that demands a second watch to catch everything."
+      },
+      {
+        title: "A Brother and 7 Siblings",
+        director: "Yandy Laurens",
+        year: "2024",
+        language: "Indonesian",
+        watched: "Sep 2025",
+        note: "A pleasant surprise from Indonesian cinema—humane, tender, and deeply moving. Following a young man with dreams of his own who suddenly becomes the caretaker for his seven nieces and nephews after his older sister's tragic death, it captures quiet family sacrifice with genuine warmth."
+      },
+      {
+        title: "Three Billboards Outside Ebbing, Missouri",
+        director: "Martin McDonagh",
+        year: "2017",
+        language: "English",
+        watched: "Sep 2025",
+        note: "A grieving mother rents three roadside billboards to publicly challenge local police over their failure to solve her daughter's murder. A masterful balance of biting dark comedy and hard-hitting drama, anchored by unforgettable performances across the entire cast."
+      },
+      {
+        title: "Weapons",
+        director: "Zach Cregger",
+        year: "2025",
+        language: "English",
+        watched: "Sep 2025",
+        note: "A small town searches for answers when an entire classroom of children vanishes overnight, leaving only a single student behind. It builds an eerie, unsettling atmosphere around a deceptively simple premise elevated by sharp storytelling—an expertly crafted mystery that delivers genuine thrills."
+      },
+      {
+        title: "Ne Zha 2",
+        director: "Jiaozi",
+        year: "2025",
+        language: "Mandarin",
+        watched: "Aug 2025",
+        note: "Picks up right where the first film left off and somehow raises the stakes even higher—another exhilarating mythological action-adventure with breathtaking animation and heart. Just watch it."
+      },
+      {
+        title: "Ne Zha",
+        director: "Jiaozi",
+        year: "2019",
+        language: "Mandarin",
+        watched: "Aug 2025",
+        note: "A wonderfully crafted mythological action-adventure with stunning animation and an emotional core that connects far beyond its folklore roots. Following a young demigod born to mortal parents who refuses to let fate define him, it's the rare animated epic that hits just as hard for adults. Simple advice: just watch it."
+      },
+      {
+        title: "Bring Her Back",
+        director: "Danny & Michael Philippou",
+        year: "2025",
+        language: "English",
+        watched: "Jul 2025",
+        note: "Finally, a horror film that understands how to build real dread. Following a brother and sister who uncover a horrifying ritual at their foster mother's secluded home, it builds chilling tension patiently—keeping its secrets tightly folded and never relying on cheap jump scares. Easily one of the best horror movies I've seen in ages."
+      },
+      {
+        title: "The Penguin Lessons",
+        director: "Peter Cattaneo",
+        year: "2024",
+        language: "English",
+        watched: "Jun 2025",
+        note: "An Englishman takes what he expects to be an easy teaching job in 1976 Argentina, only to find a country unraveling after a military coup. Amid the turmoil, a chance encounter with a rescued penguin quietly transforms his life. Based on true events—a deeply poignant, humane story about kindness."
+      },
+      {
+        title: "The Teacher Who Promised the Sea",
+        director: "Patricia Font",
+        year: "2023",
+        language: "Spanish",
+        watched: "Jun 2025",
+        note: "A deeply moving film that unearths the buried memories of the Spanish Civil War—following a woman's search for her great-grandfather as it uncovers the true story of an idealistic young teacher who promised his students they would see the sea. Quiet, powerful, and beautifully told."
+      },
+      {
+        title: "The Ballad of Wallis Island",
+        director: "James Griffiths",
+        year: "2025",
+        language: "English",
+        watched: "May 2025",
+        note: "An eccentric lottery winner invites his favorite band—two former lovers—for a private gig on his remote island home in memory of his late wife. As old tensions resurface alongside his quiet grief and solitude, the film unfolds into a tender story about enduring connection—filled with both joy and sadness."
+      },
+      {
+        title: "Ela Veezha Poonchira",
+        director: "Shahi Kabir",
+        year: "2022",
+        language: "Malayalam",
+        watched: "May 2025",
+        note: "Translated as \"Pond where leaves don't fall,\" this gripping Malayalam slow-burn thriller unfolds at a remote hilltop wireless police station where two officers confront a chilling mystery. Pairing breathtaking natural landscapes with the unsettling depths of human psychology, it's atmospheric cinema at its finest."
+      },
+      {
+        title: "Campeones",
+        director: "Javier Fesser",
+        year: "2018",
+        language: "Spanish",
+        watched: "May 2025",
+        note: "Assigned to coach a basketball team of players with intellectual disabilities as community service, a bitter, resentful coach gradually finds his assumptions dismantled by their warmth, humor, and quiet strength. Full of genuine kindness and heart, Campeones shows how much resilience lives in the very people the world too easily overlooks."
+      },
+      {
+        title: "Bob Trevino Likes It",
+        director: "Tracie Laymon",
+        year: "2024",
+        language: "English",
+        watched: "Apr 2025",
+        note: "An emotional, deeply moving story inspired by a true friendship—following a young woman longing for family after being abandoned by both parents, who forms an unexpected bond with an online stranger sharing her father's name. Anchored by standout performances and a tender screenplay, it's a quiet reminder of the kindness still left in the world. Keep some tissues handy."
+      },
+      {
+        title: "My Favourite Cake",
+        director: "Maryam Moghaddam & Behtash Sanaeeha",
+        year: "2024",
+        language: "Persian",
+        watched: "Apr 2025",
+        note: "Seventy-year-old Mahin—widowed for thirty years, with her children abroad and friends far away—makes a bold decision to pursue her own desires in a country where women's rights are severely restricted. A chance encounter with an elderly man turns into a single transformative night full of warmth and quiet rebellion, capturing the beauty of late-blooming love."
+      },
+      {
+        title: "Chinese Take-Away",
+        director: "Sebastián Borensztein",
+        year: "2011",
+        language: "Spanish",
+        watched: "Apr 2025",
+        note: "Roberto, a solitary hardware store owner who collects the world's most absurd news clippings, has his quiet routine upended by a chance encounter with a stranded Chinese man who speaks no Spanish. With clever humor and a tight screenplay, it captures both the absurdities of life and quiet human kindness. I have yet to watch a bad Ricardo Darín film, and I hope I never will."
+      },
+      {
+        title: "Central Station",
+        director: "Walter Salles",
+        year: "1998",
+        language: "Portuguese",
+        watched: "Apr 2025",
+        note: "Dora, a jaded woman who writes letters for passengers at Rio de Janeiro's central station without ever mailing them, reluctantly takes in nine-year-old Josué after he loses his mother—setting off on a journey across Brazil to find his missing father. Deeply felt, visually breathtaking, and heart-wrenching at times, it moves you beyond words and has easily earned a spot among my all-time favorite films."
+      },
+      {
+        title: "The Straight Story",
+        director: "David Lynch",
+        year: "1999",
+        language: "English",
+        watched: "",
+        note: "A farmer in his seventies rides a lawnmower from Iowa to Wisconsin to reunite with his estranged brother before it's too late. Slow, tender, and quietly devastating—a deeply human journey about family, forgiveness, and time, and one of David Lynch's most underrated gems."
+      },
+      {
+        title: "Small Things Like These",
+        director: "Tim Mielants",
+        year: "2024",
+        language: "English",
+        watched: "Feb 2025",
+        note: "If you witness injustice yet feel powerless, do you stay silent or take a stand when an entire town looks away? Diving into the dark history of Ireland's Magdalene laundries, this subtle, slow-burning drama rests on a brilliant, restrained performance by Cillian Murphy as a man who chooses kindness over conformity."
+      },
+      {
+        title: "Dalva",
+        director: "Emmanuelle Nicot",
+        year: "2022",
+        language: "French",
+        watched: "",
+        note: "Twelve-year-old Dalva lives alone with her father until the evening police place her in foster care. Through the quiet patience of her roommate and social worker, she slowly begins to see the relationship she had for what it truly was—and starts reclaiming her childhood. Tackling a difficult subject with rare delicacy and sensitivity, it leaves a lasting impact."
+      },
+      {
+        title: "A Complete Unknown",
+        director: "James Mangold",
+        year: "2024",
+        language: "English",
+        watched: "",
+        note: "As a massive Bob Dylan fan, I had been eagerly waiting for this film—and it did not disappoint. Tracing a nineteen-year-old Dylan from his arrival in New York through his meteoric rise in the folk scene, his bond with Joan Baez, and the restless turn away from folk toward new musical horizons, it brings the 1960s to life in vivid detail—anchored by an extraordinary performance from Timothée Chalamet."
+      },
+      {
+        title: "Kishkindha Kaandam",
+        director: "Dinjith Ayyathan",
+        year: "2024",
+        language: "Malayalam",
+        watched: "",
+        note: "Beginning with the quiet mystery of a grandfather's missing gun, Kishkindha Kaandam unfolds into a slow-burning thriller that grips you with suspense and leaves you thinking long after it ends. Its greatest strength is its razor-sharp writing and direction—fresh, patient, and intriguing. Another gem from Malayalam cinema."
+      },
+      {
+        title: "The Wind Will Carry Us",
+        director: "Abbas Kiarostami",
+        year: "1999",
+        language: "Persian",
+        watched: "",
+        note: "A film crew posing as engineers arrives in a remote Iranian village to document the mourning rituals of an ailing hundred-year-old woman. Rich with quiet metaphors and nuance, Kiarostami's film rewards patience—a deeply contemplative, poetic meditation on life, death, love, and human distance that offers more quiet wisdom than many books."
+      },
+      {
+        title: "Through the Olive Trees",
+        director: "Abbas Kiarostami",
+        year: "1994",
+        language: "Persian",
+        watched: "",
+        note: "An Iranian director tries to mediate between two actors on set whose personal history mirrors the larger constraints of love and tradition in rural Iran. Seamlessly weaving a film within a film against patient, serene shots of the countryside, its simple premise opens into luminous layers of meaning about art, relationships, and life."
+      },
+      {
+        title: "Where Is My Friend's House?",
+        director: "Abbas Kiarostami",
+        year: "1987",
+        language: "Persian",
+        watched: "",
+        note: "A simple yet deeply heartfelt story that captures both the innocence of childhood and the quiet power of empathy. Following a young Iranian schoolboy's determined quest to return a classmate's notebook, it turns a small act of care into something quietly profound."
+      },
+      {
+        title: "Churuli",
+        director: "Lijo Jose Pellissery",
+        year: "2021",
+        language: "Malayalam",
+        watched: "Oct 2024",
+        note: "Two undercover cops venture deep into the misty forest village of Churuli on the trail of a fugitive, only to find themselves caught in a bizarre, disorienting time loop. Thick with eerie atmospheric tension and unsettling metaphysical mystery, Lijo Jose Pellissery's mind-bending trip is the kind of film that immediately sends you hunting through Reddit threads for interpretations once the credits roll."
+      },
+      {
+        title: "How to Make Millions Before Grandma Dies",
+        director: "Pat Boonnitipat",
+        year: "2024",
+        language: "Thai",
+        watched: "Sep 2024",
+        note: "A young man quits his job to care for his ailing grandmother, driven at first by hopes of inheriting her fortune—only to be quietly reshaped by lessons in patience, love, and human connection. Easily one of the finest, most deeply felt films of recent years. Keep tissues nearby."
+      },
+      {
+        title: "Touch",
+        director: "Baltasar Kormákur",
+        year: "2024",
+        language: "Icelandic",
+        watched: "Aug 2024",
+        note: "An Icelandic man sets out on an emotional journey to find his first love, who vanished fifty years ago, before his time runs out. Quietly crafted and deeply felt, it dives into tender emotional and moral dilemmas—the kind of film that lingers in your head long after it ends."
+      },
+      {
+        title: "Maharaja",
+        director: "Nithilan Saminathan",
+        year: "2024",
+        language: "Tamil",
+        watched: "Aug 2024",
+        note: "A gripping Tamil tale of revenge and redemption centered on a quiet barber seeking justice for his daughter amid a tangled web of hidden truths. Powered by Vijay Sethupathi's remarkable performance, razor-sharp editing, and a devastating final-act twist, it breathes genuine craft and emotional weight into crime cinema."
+      },
+      {
+        title: "Holy Spider",
+        director: "Ali Abbasi",
+        year: "2022",
+        language: "Persian",
+        watched: "",
+        note: "A chilling, visceral portrait of a female journalist pursuing the truth behind a string of murders in Mashhad, Iran. Unflinching and thick with unease, its raw portrayal of faith, society, and the darkness hiding in plain sight confronts you with uncomfortable truths that linger long after the credits roll."
+      },
+      {
+        title: "The Aura",
+        director: "Fabián Bielinsky",
+        year: "2005",
+        language: "Spanish",
+        watched: "",
+        note: "After loving Fabián Bielinsky's Nine Queens, I sought out everything else he made—and sadly this was his only other feature before he passed away in 2006. Following an epileptic taxidermist drawn into a real-life heist in the eerie Patagonian forest, it's a meticulously crafted psychological thriller anchored by Ricardo Darín's hypnotic performance. Cinema lost a remarkable filmmaker far too soon."
+      },
+      {
+        title: "About Dry Grasses",
+        director: "Nuri Bilge Ceylan",
+        year: "2023",
+        language: "Turkish",
+        watched: "Jun 2024",
+        note: "Set deep in the wintry landscape of rural eastern Anatolia, Ceylan's unhurried drama follows Samet—an art teacher longing for Istanbul—as an accusation tests him through a tangled interplay of guilt, denial, and introspection. Every frame carries the stark isolation of the snowy terrain alongside the characters' quiet inner turmoil, making you a silent witness to moral ambiguity, societal weight, and fleeting moments of hope."
+      },
+      {
+        title: "Trenque Lauquen (Parts I & II)",
+        director: "Laura Citarella",
+        year: "2022",
+        language: "Spanish",
+        watched: "Jun 2024",
+        note: "Sometimes it feels impossible to review a film because you walk away feeling like you just finished a sprawling novel rather than four hours of cinema. Split across two parts in the Argentine town of Trenque Lauquen, it begins with Laura's sudden disappearance as two men who love her set out to find her without ever becoming true rivals—unfolding into a rich tapestry of secret love letters hidden in books, a strange lakeside mystery, and the quiet pull of the open plains."
+      },
+      {
+        title: "No Country for Old Men",
+        director: "Joel & Ethan Coen",
+        year: "2007",
+        language: "English",
+        watched: "Jun 2024",
+        note: "A tense, unforgettable neo-Western set in the stark 1980 West Texas desert, adapted from Cormac McCarthy's novel. Through a relentless cat-and-mouse chase, the Coen brothers blend razor-sharp suspense with quiet philosophical weight—exploring fate, conscience, and the ruthless march of time. Javier Bardem's Anton Chigurh is genuinely chilling, anchored by Josh Brolin's gritty resolve and Tommy Lee Jones's somber, weary depth as Sheriff Bell."
+      },
+      {
+        title: "Nine Queens",
+        director: "Fabián Bielinsky",
+        year: "2000",
+        language: "Spanish",
+        watched: "Jun 2024",
+        note: "An Argentine heist masterclass in con artistry—featuring Ricardo Darín, one of my all-time favorite actors. Unfolding over a single day in the economic turmoil of 2000 Buenos Aires, seasoned con man Marcos takes rookie Juan under his wing to pull off a counterfeit rare-stamp deal, spiraling into a labyrinth of double-crosses and dark humor that keeps you guessing right up to its astonishing finale."
+      },
+      {
+        title: "The Delinquents",
+        director: "Rodrigo Moreno",
+        year: "2023",
+        language: "Spanish",
+        watched: "Jun 2024",
+        note: "A refreshing, offbeat Argentine heist comedy-drama that trades thriller tropes for dry humor and existential reflection. When Buenos Aires bank clerk Morán steals $650,000—exactly double what he would earn until retirement—and splits it with his colleague Román in exchange for hiding the cash while he serves his sentence, the film drifts from a sharp heist setup into an unhurried, witty meditation on freedom, routine, and mid-life longing. Its meandering second half won't be for everyone, yet its quiet originality makes it well worth watching."
+      },
+      {
+        title: "Kumbalangi Nights",
+        director: "Madhu C. Narayanan",
+        year: "2019",
+        language: "Malayalam",
+        watched: "Jun 2024",
+        note: "Set in the picturesque Kerala fishing village of Kumbalangi, this Malayalam family drama follows four brothers—Saji, Bonny, Bobby, and Franky—whose strained bonds and shared history anchor one of the warmest films I've seen. It moves effortlessly between life's harsh realities and moments of genuine compassion, pairing tranquil backwater cinematography, a lyrical score, and effortless ensemble performances into a deeply moving story about abandonment, redemption, and standing up for the people you hold dear."
+      },
+      {
+        title: "No Smoking",
+        director: "Anurag Kashyap",
+        year: "2007",
+        language: "Hindi",
+        watched: "May 2024",
+        note: "Anurag Kashyap's wildest swing—a bold, surreal outlier in Hindi cinema that threw out every mainstream rule. Following a narcissistic chain-smoker (John Abraham) who visits a mysterious rehabilitation center run by Baba Bengali (a brilliant Paresh Rawal), it spirals into a labyrinth of dark humor, horror, and illusion that keeps you questioning what is real right up to the end."
+      },
+      {
+        title: "Manjummel Boys",
+        director: "Chidambaram",
+        year: "2024",
+        language: "Malayalam",
+        watched: "May 2024",
+        note: "Based on a true 2006 rescue, Manjummel Boys follows a tight-knit group of friends from a small town near Kochi whose trip to Kodaikanal turns desperate when one of them falls deep into the treacherous Guna Caves. Powered by grounded performances and relentless suspense, its greatest strength is how deeply it captures friendship—turning a gripping survival thriller into a heartfelt tribute to courage and loyalty."
+      },
+      {
+        title: "Exhuma",
+        director: "Jang Jae-hyun",
+        year: "2024",
+        language: "Korean",
+        watched: "May 2024",
+        note: "A standout South Korean supernatural horror where ancestral curses and buried history collide with modern life. When a wealthy family turns to shaman Hwa-rim and her protégé to uncover why their newborn is plagued by a mysterious illness, their search leads to an unmarked grave near the North Korean border. Blending Korean shamanism, folklore, and occult ritual with mesmerizing performances and atmospheric visuals, Exhuma leaves a lasting chill."
+      },
+      {
+        title: "Perfect Days",
+        director: "Wim Wenders",
+        year: "2023",
+        language: "Japanese",
+        watched: "Apr 2024",
+        note: "I waited ages for the right state of mind to watch Perfect Days, knowing it asked for quiet attention—and it was completely worth the wait. Following Hirayama, a public toilet cleaner in Tokyo, every scene feels like a gentle meditation on routine, music, trees, and light. With exquisite grace, Wim Wenders reveals layers of loneliness, longing, and unexpected connection, reminding us to savor ordinary moments and find solace in the small things."
+      },
+      {
+        title: "The Zone of Interest",
+        director: "Jonathan Glazer",
+        year: "2023",
+        language: "German",
+        watched: "Apr 2024",
+        note: "Adapted loosely from Martin Amis's novel, Jonathan Glazer's film paints a chilling portrait of the mundane domestic life of Auschwitz commandant Rudolf Höss and his wife Hedwig right beside the camp's garden walls. Played with haunting restraint by Christian Friedel and Sandra Hüller—never as caricatures, simply people with routines and ambitions—the quiet juxtaposition of ordinary family tranquility against unimaginable horror beyond the fence lingers like nothing else."
+      },
+      {
+        title: "Once, Begin Again & Sing Street",
+        director: "John Carney",
+        year: "2007–2016",
+        language: "English",
+        watched: "Mar 2024",
+        note: "John Carney's secret is merging raw human emotion with melodies that stay with you long after the credits roll—intimate films that feel like pop songs in the best sense. From the stripped-back Dublin romance of Once to second chances in Begin Again and the joyful, rebellious coming-of-age spirit of Sing Street, his stories treat music not as background noise, but as the thing that heals, connects, and helps people find their voice."
+      },
+      {
+        title: "The Before Trilogy (Sunrise, Sunset, Midnight)",
+        director: "Richard Linklater",
+        year: "1995–2013",
+        language: "English",
+        watched: "Mar 2024",
+        note: "Following Jesse and Celine across two decades and three unforgettable encounters, Richard Linklater's trilogy captures the full arc of love and time—from the electric idealism of a single night in Vienna (Before Sunrise), to the bittersweet \"what ifs\" of a Paris reunion nine years later (Before Sunset), to the weathered, honest friction of long-term commitment in Greece (Before Midnight). Driven by naturalistic conversation and quiet intimacy, it shows how love deepens even when life gets complicated."
+      },
+      {
+        title: "A Separation",
+        director: "Asghar Farhadi",
+        year: "2011",
+        language: "Persian",
+        watched: "Mar 2024",
+        note: "A towering achievement in Asghar Farhadi's work, offering a riveting exploration of family bonds and moral dilemmas in contemporary Iran. Following a married couple navigating a cascade of difficult choices as secrets unravel and tensions escalate, Farhadi exposes the quiet complexities of human nature—painting a poignant portrait of love, sacrifice, and the search for justice."
+      },
+      {
+        title: "The Salesman",
+        director: "Asghar Farhadi",
+        year: "2016",
+        language: "Persian",
+        watched: "Mar 2024",
+        note: "A gripping story of a couple whose lives are upended by a sudden act of violence. Framed through Arthur Miller's play Death of a Salesman, Farhadi traces the fragile fault lines of trust, pride, guilt, and redemption as the characters search for closure and wrestle with the weight of forgiveness."
+      },
+      {
+        title: "About Elly",
+        director: "Asghar Farhadi",
+        year: "2009",
+        language: "Persian",
+        watched: "Mar 2024",
+        note: "A mesmerizing look at the fallout of a mysterious disappearance during a seaside getaway. Through meticulous storytelling and subtle performances, Farhadi probes truth, perception, and social expectations—watching friendships unravel as hidden truths surface and quietly forcing us to question our own assumptions."
+      },
+      {
+        title: "Days of Being Wild",
+        director: "Wong Kar-wai",
+        year: "1990",
+        language: "Cantonese",
+        watched: "Mar 2024",
+        note: "Wong Kar-wai introduces a mosaic of restless souls yearning for connection in 1960s Hong Kong. Through tangled relationships and chance encounters across neon-lit streets and smoky interiors, he unravels the complexities of desire and fleeting intimacy—where loneliness lingers like a silent shadow behind every moment of passion."
+      },
+      {
+        title: "In the Mood for Love",
+        director: "Wong Kar-wai",
+        year: "2000",
+        language: "Cantonese",
+        watched: "Mar 2024",
+        note: "Transporting us back to 1960s Hong Kong, Wong Kar-wai immerses us in the restrained, aching yearning between two neighbors who discover their spouses' infidelity. Against lush cinematography and a stirring score, he crafts a symphony of unspoken desires, silent gestures, and shared glances—echoing the quiet emptiness of unfulfilled longing."
+      },
+      {
+        title: "2046",
+        director: "Wong Kar-wai",
+        year: "2004",
+        language: "Cantonese",
+        watched: "Mar 2024",
+        note: "Propelling us into a nostalgic yet futuristic realm where time feels both fluid and unyielding, Wong Kar-wai weaves dreamlike corridors and tangled memories into a labyrinth of desire. As its characters drift between a dystopian future and the recesses of their own hearts, the echoes of past loves refuse to fade."
+      },
+      {
+        title: "Bramayugam",
+        director: "Rahul Sadasivan",
+        year: "2024",
+        language: "Malayalam",
+        watched: "Mar 2024",
+        note: "Set in 17th-century Malabar, this Malayalam folk horror weaves history, myth, and creeping dread as two men escaping Portuguese slave traders stumble into a haunted mansion harboring a malevolent force. Anchored by powerhouse performances from Mammootty, Sidharth Bharathan, and Arjun Ashokan, Rahul Sadasivan's eerie direction builds a lingering unease—visually stunning and technically flawless."
+      },
+      {
+        title: "Aattam (The Play)",
+        director: "Anand Ekarshi",
+        year: "2023",
+        language: "Malayalam",
+        watched: "Mar 2024",
+        note: "Unfolding over a single meeting of a theatre group after its sole actress accuses a popular star of harassment, Anand Ekarshi's Malayalam chamber drama exposes how quickly allegiances shift when self-interest collides with conscience. Carrying echoes of 12 Angry Men and Anatomy of a Fall, it's a gripping, nuanced portrait of bias, complicity, and moral shades of gray—anchored by raw, authentic ensemble performances."
+      },
+      {
+        title: "Kaalakaandi",
+        director: "Akshat Verma",
+        year: "2018",
+        language: "Hindi",
+        watched: "Mar 2024",
+        note: "A wild, offbeat Hindi black comedy from the writer of Delhi Belly that weaves together several chaotic, intersecting nights across Mumbai. Led by a wonderfully unhinged, endearing Saif Ali Khan, it balances absurd dark humor with surprising tenderness for its characters' existential crises—vibrant, daring, and a refreshing break from formulaic Bollywood."
+      },
+      {
+        title: "Fallen Leaves",
+        director: "Aki Kaurismäki",
+        year: "2023",
+        language: "Finnish",
+        watched: "Feb 2024",
+        note: "Aki Kaurismäki weaves mundanity, urban sadness, dry deadpan humor, and tender romance into a quiet love story set in Helsinki. When two lonely souls, Ansa and Holappa, cross paths at a karaoke bar amid everyday hardships and setbacks, a fragile warmth blooms between them. With minimal dialogue and uncluttered honesty, the characters feel deeply real—capturing love, resilience, and the quiet endurance of the human spirit."
+      },
+      {
+        title: "The Night of the 12th",
+        director: "Dominik Moll",
+        year: "2022",
+        language: "French",
+        watched: "Feb 2024",
+        note: "Tasked with investigating the brutal murder of a young woman in Grenoble, a newly promoted police captain finds himself consumed by an unsolved case that quietly exposes the cracks in a male-dominated justice system. Moving far beyond a standard crime procedural, Dominik Moll captures the psychological toll of obsession and the blind spots of law enforcement—epitomized by the haunting image of Yohan pedaling furiously while going nowhere."
+      },
+      {
+        title: "The Teachers' Lounge",
+        director: "İlker Çatak",
+        year: "2023",
+        language: "German",
+        watched: "Feb 2024",
+        note: "Easily the best non-English film of 2023—an intense, nerve-rattling drama inside a tight-knit school community where a string of thefts sparks spiraling suspicion and paranoia. Driven by Leonie Benesch's remarkable performance as idealistic teacher Carla Nowak, İlker Çatak turns ordinary classroom moments into relentless tension while probing privacy, prejudice, and the unintended fallout of well-meaning decisions."
+      },
+      {
+        title: "The Blue Caftan",
+        director: "Maryam Touzani",
+        year: "2022",
+        language: "Arabic",
+        watched: "Feb 2024",
+        note: "A tender Moroccan Arabic-language drama exploring unconditional love, loyalty, and quiet acceptance within societal expectations. Halim and Mina devote themselves to their traditional caftan shop until hiring a young apprentice, Youssef, brings unspoken truths to the surface alongside Mina's fading health. Navigating love for craftsmanship, for another person, and for life's simplest joys, Maryam Touzani tells their story with rare grace and emotional nuance."
+      },
+      {
+        title: "The Skin I Live In",
+        director: "Pedro Almodóvar",
+        year: "2011",
+        language: "Spanish",
+        watched: "",
+        note: "Pedro Almodóvar blurs psychological thriller, melodrama, and dark sci-fi into a twisted, layered exploration of identity, obsession, and revenge. Following brilliant plastic surgeon Robert Ledgard (Antonio Banderas) and the mysterious captive Vera (Elena Anaya) kept on his secluded estate, its intricate flashbacks steadily unravel a shocking web of secrets—unsettling, bold, and completely unpredictable."
+      },
+      {
+        title: "Aatmapamphlet",
+        director: "Ashish Avinash Bende",
+        year: "2023",
+        language: "Marathi",
+        watched: "Feb 2024",
+        note: "A sharp, inventive Marathi coming-of-age film set against the social and economic shifts of 1990s India. Following a young boy from a lower caste who falls for an upper-caste girl, it navigates caste and religion with wit, absurd humor, and genuine sensitivity—turning youth, friendship, and love into a buoyant quiet triumph over societal barriers."
+      },
+      {
+        title: "Radical",
+        director: "Christopher Zalla",
+        year: "2023",
+        language: "Spanish",
+        watched: "Feb 2024",
+        note: "Based on a true story set in the border city of Matamoros, Mexico, where a new teacher refuses to give up on a struggling classroom surrounded by hardship. By tossing out rigid scripts in favor of curiosity and creative problem-solving, the film captures the transformative power of education—anchored by palpable, heartwarming chemistry between teacher and students."
+      },
+      {
+        title: "Godzilla Minus One",
+        director: "Takashi Yamazaki",
+        year: "2023",
+        language: "Japanese",
+        watched: "Jan 2024",
+        note: "Far beyond a traditional kaiju spectacle, Takashi Yamazaki's Godzilla Minus One pairs breathtaking visual craft with a deeply human postwar drama. Set amid the ruins of post-World War II Japan, it weaves guilt, redemption, and collective resilience into the very core of the story—turning every terrifying roar into a moving testament to solidarity and the will to rebuild."
+      },
+      {
+        title: "Minari",
+        director: "Lee Isaac Chung",
+        year: "2020",
+        language: "Korean",
+        watched: "Jan 2024",
+        note: "A luminous, deeply felt portrait of a Korean American family starting over on a small farm in rural Arkansas. Led by Steven Yeun's layered portrayal of Jacob's stubborn ambition and framed by Lachlan Milne's sweeping yet intimate cinematography, Lee Isaac Chung weaves humor, tenderness, and quiet sorrow into a universal story about family, hope, and taking root."
+      },
+      {
+        title: "4 Months, 3 Weeks and 2 Days",
+        director: "Cristian Mungiu",
+        year: "2007",
+        language: "Romanian",
+        watched: "Jan 2024",
+        note: "Unfolding over a single harrowing day in Communist Romania, Mungiu's austere masterpiece follows university students Otilia and Găbița as they navigate secrecy, danger, and moral dread to secure an illegal abortion. Unflinching and quietly devastating, it's a towering portrait of loyalty, fear, and what a repressive regime exacts from women."
+      },
+      {
+        title: "Io Capitano",
+        director: "Matteo Garrone",
+        year: "2023",
+        language: "Wolof",
+        watched: "Jan 2024",
+        note: "An evocative, harrowing odyssey following two young Senegalese boys, Seydou and Moussa, as they leave Dakar in hopes of reaching Europe. Matteo Garrone balances dazzling desert landscapes and touches of dreamlike spirituality against brutal human realities—turning their arduous journey into a deeply moving portrait of hope and resilience."
+      },
+      {
+        title: "Monster",
+        director: "Hirokazu Kore-eda",
+        year: "2023",
+        language: "Japanese",
+        watched: "Jan 2024",
+        note: "Told across shifting perspectives—a single mother, her fifth-grade son Minato, his classmate Yori, and their teacher Mr. Hori—Kore-eda gently unravels the question behind its title: who is really the monster? As each layer opens, blame dissolves into empathy, revealing a tender, quietly heartbreaking portrait of childhood friendship and human misunderstanding."
+      },
+      {
+        title: "Society of the Snow",
+        director: "J. A. Bayona",
+        year: "2023",
+        language: "Spanish",
+        watched: "Jan 2024",
+        note: "Based on the true story of the 1972 Uruguayan rugby flight crash in the Andes, J. A. Bayona's survival drama moves seamlessly between gripping dread, harrowing loss, and heart-swelling relief. Anchored by raw, deeply committed performances from a cast of Uruguayan and Argentine newcomers, it becomes a towering tribute to human resilience and the unbreakable bonds forged in the harshest conditions."
+      },
+      {
+        title: "Joyland",
+        director: "Saim Sadiq",
+        year: "2022",
+        language: "Urdu",
+        watched: "Dec 2023",
+        note: "Set against the vibrant streets of inner-city Lahore, Saim Sadiq's film traces the Rana family after their younger son Haider secretly takes a job at an erotic dance theater—quietly unraveling deeply rooted patriarchal expectations around desire, gender, and personal freedom. Tender, brave, and visually rich, it lingers as a deeply felt portrait of people trying to claim a small piece of happiness."
+      },
+      {
+        title: "Iratta",
+        director: "Rohit M. G. Krishnan",
+        year: "2023",
+        language: "Malayalam",
+        watched: "Dec 2023",
+        note: "Opening with the mysterious death of police officer Vinod Kumar and the investigation led by his estranged twin brother Pramod (both played brilliantly by Joju George), this Malayalam crime thriller unfolds through conflicting accounts that slowly expose dark truths and buried family trauma. Driven by themes of guilt, regret, and past sins, its gut-wrenching climax lifts it far beyond an ordinary murder mystery."
+      },
+      {
+        title: "Saltburn",
+        director: "Emerald Fennell",
+        year: "2023",
+        language: "English",
+        watched: "Dec 2023",
+        note: "A bold, candy-coated descent into obsession and manipulation set in 2007 England. When Oxford student Oliver Quick (Barry Keoghan) is invited to spend the summer at the sprawling family estate of his charismatic classmate Felix (Jacob Elordi), camaraderie rapidly curdles into deception and dark ambition. Visually lush and audacious—definitely not for everyone, yet a deliciously unsettling ride."
+      },
+      {
+        title: "The Holdovers",
+        director: "Alexander Payne",
+        year: "2023",
+        language: "English",
+        watched: "Dec 2023",
+        note: "A warm, wonderfully bittersweet Christmas comedy-drama set in 1970 at a New England boarding school, where a prickly history teacher (Paul Giamatti) is stuck chaperoning a handful of stranded students over the holidays. Balancing sharp humor with quiet grief and redemption—especially in the evolving bond between Hunham and student Angus Tully—it's the rare holiday film with genuine heart."
+      },
+      {
+        title: "Ida",
+        director: "Paweł Pawlikowski",
+        year: "2013",
+        language: "Polish",
+        watched: "Dec 2023",
+        note: "A hauntingly beautiful portrait of identity and heritage in austere 1960s Poland. Just before taking her vows as a nun, young novitiate Anna uncovers a family secret and sets out across stark postwar landscapes with her estranged aunt—two polar opposites confronting dark, painful history together. Paweł Pawlikowski's stark black-and-white framing and negative space carry the quiet weight of their past in every shot."
+      },
+      {
+        title: "The Worst Person in the World",
+        director: "Joachim Trier",
+        year: "2021",
+        language: "Norwegian",
+        watched: "Dec 2023",
+        note: "A refreshingly honest, luminous portrait of modern adulthood, love, and self-discovery following Julie (Renate Reinsve) across distinct chapters of her life in Oslo. Steering clear of romantic clichés, Joachim Trier captures intimacy, infatuation, restlessness, and heartbreak in all their messy, unpredictable truth—feeling deeply personal and universal at the same time."
+      },
+      {
+        title: "I Saw the Devil",
+        director: "Kim Jee-woon",
+        year: "2010",
+        language: "Korean",
+        watched: "Dec 2023",
+        note: "A relentless, visceral psychological thriller following a secret agent on an obsessive quest for vengeance against the sadistic killer who murdered his fiancée. Not for the faint of heart, its unsettling brilliance lies in how it steadily blurs the line between hunter and monster—leaving you questioning who the devil really is."
+      },
+      {
+        title: "The Chaser",
+        director: "Na Hong-jin",
+        year: "2008",
+        language: "Korean",
+        watched: "Dec 2023",
+        note: "A taut, breathless Korean thriller following a disgraced ex-detective racing through rain-soaked alleyways and a grim urban underbelly to find missing women before time runs out. Blending gritty realism, relentless tension, and sharp social critique, Na Hong-jin turns a cat-and-mouse chase into something far darker and more gripping than standard genre fare."
+      },
+      {
+        title: "Silenced",
+        director: "Hwang Dong-hyuk",
+        year: "2011",
+        language: "Korean",
+        watched: "Dec 2023",
+        note: "Based on true events, this unflinching Korean drama follows a newly appointed art teacher who uncovers systemic abuse against deaf students by school staff—and the institutional cover-ups shielding those responsible. Raw, harrowing, and deeply urgent, it exposes how easily the guilty evade accountability and uses cinema as a fierce call for justice."
+      },
+      {
+        title: "Paterson",
+        director: "Jim Jarmusch",
+        year: "2016",
+        language: "English",
+        watched: "Dec 2023",
+        note: "Unfolding over a single quiet week in the life of a poetry-writing bus driver in Paterson, New Jersey, Jim Jarmusch's film trades conventional plot for the gentle rhythm of ordinary days. Anchored by Adam Driver's tender, understated performance, it finds extraordinary beauty in small routines, overheard conversations, and quiet creative devotion—encouraging you to slow down and notice the poetry hiding in plain sight."
+      },
+      {
+        title: "Laal Kaptaan",
+        director: "Navdeep Singh",
+        year: "2019",
+        language: "Hindi",
+        watched: "Dec 2023",
+        note: "A brooding, atmospheric revenge saga set across the rugged landscapes of eighteenth-century India. Anchored by Saif Ali Khan's intense, career-best turn as the enigmatic bounty hunter Gossain, Navdeep Singh pairs rich, dusty cinematography with a slow-burn narrative where history, folklore, and vengeance intertwine."
+      },
+      {
+        title: "Headhunters",
+        director: "Morten Tyldum",
+        year: "2011",
+        language: "Norwegian",
+        watched: "Dec 2023",
+        note: "A slick, razor-sharp Norwegian thriller adapted from Jo Nesbø's novel that blends dark humor with breathless suspense. Following corporate recruiter Roger Brown—whose secret double life as an art thief spirals spectacularly out of control—Morten Tyldum delivers relentless twists, tight plotting, and high stakes from start to finish."
+      },
+      {
+        title: "There Will Be Blood",
+        director: "Paul Thomas Anderson",
+        year: "2007",
+        language: "English",
+        watched: "Dec 2023",
+        note: "A towering portrait of ambition and faith colliding, as Paul Thomas Anderson pits relentless capitalism against evangelical influence in a struggle for people's souls. Daniel Day-Lewis gives an unforgettable, unyielding performance opposite Paul Dano, elevated by sweeping cinematography and Jonny Greenwood's eerie, haunting score—a film that challenges and resonates long after the screen goes dark."
+      },
+      {
+        title: "The Secret in Their Eyes (El Secreto de Sus Ojos)",
+        director: "Juan José Campanella",
+        year: "2009",
+        language: "Spanish",
+        watched: "Dec 2023",
+        note: "One of my all-time favorite international films—an Argentine masterpiece that weaves a taut crime thriller together with aching romance and the shadow of political unrest. Following a retired legal counselor (Ricardo Darín) revisiting an unsolved case across two timelines, it balances suspense with heartbreak in ways that make your heart ache. Fair warning: skip the Hollywood remake."
+      },
+      {
+        title: "Past Lives",
+        director: "Celine Song",
+        year: "2023",
+        language: "Korean",
+        watched: "Dec 2023",
+        note: "It had been a long time since a romantic film lingered with me long after the credits rolled. Following two childhood friends whose lives diverge across continents over twenty-four years, Past Lives trades grand romantic gestures for something far truer—stolen glances, quiet regret, sorrow, and the tender joy of rediscovery. Romance here lives in incomplete stories left untouched. That ending scene still breaks my heart."
+      },
+      {
+        title: "Anatomy of a Fall",
+        director: "Justine Triet",
+        year: "2023",
+        language: "French",
+        watched: "Dec 2023",
+        note: "When a woman stands accused of murdering her husband, insisting his death was a tragic accident, the sole witness is her blind son—who heard their arguments and is caught between love and the truth. Moving seamlessly from courtroom procedural into a devastating portrait of a fractured marriage where pride pulls everything apart, Justine Triet's screenplay and extraordinary performances linger long after the verdict."
+      },
+      {
+        title: "Compartment No. 6",
+        director: "Juho Kuosmanen",
+        year: "2021",
+        language: "Finnish",
+        watched: "Dec 2023",
+        note: "If Before Sunrise is the classic train-encounter romance, Compartment No. 6 offers something quieter and just as disarming: a hesitant, unexpected friendship between a boisterous Russian miner and an introspective Finnish student crossing snowy landscapes toward Murmansk. Through awkward silences, shared warmth, and small lessons about heartbreak and solitude, a long train ride becomes a quietly transformative passage."
+      },
+      {
+        title: "Taste of Cherry",
+        director: "Abbas Kiarostami",
+        year: "1997",
+        language: "Persian",
+        watched: "Dec 2023",
+        note: "A quiet, uncompromising meditation on life and death, following a man driving through the dusty hills outside Tehran in search of someone willing to help him end his life. Rejecting conventional plot in favor of unhurried conversations with strangers along the way, Kiarostami uses barren landscapes, silence, and spare dialogue to invite deep reflection on human connection and the fragile value of being alive."
+      },
+      {
+        title: "Incendies",
+        director: "Denis Villeneuve",
+        year: "2010",
+        language: "French",
+        watched: "Dec 2023",
+        note: "A haunting portrait of family secrets and the long shadow of war. When twins Jeanne and Simon travel to the Middle East after their mother's death to fulfill the terms of her will, they uncover a labyrinth of tragedy, sacrifice, perseverance, and choices forged in wartime. Its revelations hit like a Greek tragedy and stay with you forever."
+      },
+      {
+        title: "Portrait of a Lady on Fire",
+        director: "Céline Sciamma",
+        year: "2019",
+        language: "French",
+        watched: "Dec 2023",
+        note: "Set in eighteenth-century Brittany, Céline Sciamma's film follows a painter commissioned to secretly capture a young woman's portrait—watching a deep, forbidden connection quietly ignite between them. With painterly coastal frames and candlelit interiors, it celebrates the female gaze and art as an act of memory and desire—visually breathtaking and emotionally unforgettable."
+      },
+      {
+        title: "Argentina, 1985",
+        director: "Santiago Mitre",
+        year: "2022",
+        language: "Spanish",
+        watched: "Dec 2023",
+        note: "A gripping courtroom drama chronicling the prosecutors who dared to put the heads of Argentina's bloody military dictatorship on trial against overwhelming odds. Sharp, urgent, and deeply moving, it stands as a fierce reminder that crimes against humanity cannot go unanswered and that democracy and accountability are worth fighting for."
+      },
+      {
+        title: "Women Talking",
+        director: "Sarah Polley",
+        year: "2022",
+        language: "English",
+        watched: "Dec 2023",
+        note: "After uncovering years of systematic abuse inside their isolated colony, the women gather in a hayloft to face an agonizing choice—do nothing, stay and fight, or leave before the men return. Through fierce, nuanced debate over faith, power, forgiveness, and justice, Sarah Polley crafts an unflinching portrait of solidarity and the quiet strength of those who refuse to be silenced."
+      },
+      {
+        title: "Decision to Leave",
+        director: "Park Chan-wook",
+        year: "2022",
+        language: "Korean",
+        watched: "Dec 2023",
+        note: "Park Chan-wook turns a murder investigation into an intoxicating romantic thriller, following a married detective investigating a mysterious death who grows quietly obsessed with the victim's enigmatic widow. Where suspicion meets longing, a playful yet aching dance of emotions unfolds—suspenseful, inventive, and hypnotically crafted."
+      },
+      {
+        title: "I'm Thinking of Ending Things",
+        director: "Charlie Kaufman",
+        year: "2020",
+        language: "English",
+        watched: "Dec 2023",
+        note: "A surreal psychological puzzle that blurs the boundary between memory, perception, and reality during a snowbound road trip to meet a boyfriend's parents. Steeped in dense dialogue, disorienting shifts in time, and existential dread, Charlie Kaufman's film resists easy answers and lingers like a strange, introspective dream you keep trying to unravel."
+      }
+    ];
+
+    let activeLanguage = "All";
+
+    function getLanguageGroups() {
+      const counts = {};
+      FILMS.forEach((f) => {
+        counts[f.language] = (counts[f.language] || 0) + 1;
+      });
+      const major = Object.entries(counts)
+        .filter(([, count]) => count >= 2)
+        .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+        .map(([lang, count]) => ({ key: lang, label: lang, count }));
+      const otherCount = Object.values(counts).filter((c) => c < 2).reduce((a, b) => a + b, 0);
+      const majorSet = new Set(major.map((g) => g.key));
+      const groups = [{ key: "All", label: "All", count: FILMS.length }, ...major];
+      if (otherCount > 0) groups.push({ key: "Other", label: "Other", count: otherCount });
+      return { groups, majorSet, totalLanguages: Object.keys(counts).length };
+    }
+
+    function renderFilters() {
+      const { groups } = getLanguageGroups();
+      const el = document.getElementById("filmFilters");
+      el.innerHTML = groups
+        .map((g) => `<button type="button" data-language="${g.key}" class="film-filter-btn ${activeLanguage === g.key ? "active" : ""}">${g.label} (${g.count})</button>`)
+        .join("");
+
+      el.querySelectorAll("[data-language]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeLanguage = btn.dataset.language;
+          render();
+        });
+      });
+    }
+
+    function render() {
+      renderFilters();
+      const { majorSet, totalLanguages } = getLanguageGroups();
+      const items =
+        activeLanguage === "All"
+          ? FILMS
+          : activeLanguage === "Other"
+          ? FILMS.filter((f) => !majorSet.has(f.language))
+          : FILMS.filter((f) => f.language === activeLanguage);
+
+      const countEl = document.getElementById("filmCount");
+      if (activeLanguage === "All") {
+        countEl.textContent = `${items.length} films · ${totalLanguages} languages`;
+      } else if (activeLanguage === "Other") {
+        countEl.textContent = `${items.length} films · other languages`;
+      } else {
+        countEl.textContent = `${items.length} ${items.length === 1 ? "film" : "films"} · ${activeLanguage}`;
+      }
+
+      document.getElementById("filmList").innerHTML = items
+        .map(
+          (f) => `
+          <article class="film-entry">
+            <div class="film-side">
+              <span class="film-country">${f.language}</span>
+              ${f.watched ? `<span class="film-watched">${f.watched}</span>` : ""}
+            </div>
+            <div>
+              <h2 class="film-title">${f.title}</h2>
+              <p class="film-credits">${f.director} · ${f.year}</p>
+              <p class="film-thought">${f.note}</p>
+            </div>
+          </article>
+        `
+        )
+        .join("");
+    }
+
+    render();
+  </script>
+</body>
+</html>

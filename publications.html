@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Publications — Dipkamal Bhusal</title>
+  <meta name="description" content="Complete list of publications by Dipkamal Bhusal in explainable AI, adversarial robustness, vision-language models, and LLM security." />
+  <meta name="author" content="Dipkamal Bhusal" />
+  <meta name="theme-color" content="#1B6B63" />
+  <link rel="canonical" href="https://dipkamal.github.io/publications.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B6B63'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%23FFFDF9'%3EDB%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=2026" />
+  <style>
+    .archive-main {
+      padding: 48px 0 92px;
+    }
+    @media (min-width: 640px) {
+      .archive-main {
+        padding: 64px 0 104px;
+      }
+    }
+    .archive-header {
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 44px;
+    }
+    .archive-header h1 {
+      margin: 8px 0 0;
+      font-family: var(--font-display);
+      font-size: clamp(34px, 5vw, 48px);
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: -0.028em;
+      color: var(--ink);
+    }
+    .archive-header p {
+      margin: 12px 0 0;
+      font-size: 15.5px;
+      line-height: 1.72;
+      color: var(--ink-secondary);
+      max-width: 600px;
+    }
+    .archive-footer {
+      margin-top: 64px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="Back to Dipkamal Bhusal homepage">
+        <span class="brand-mark" aria-hidden="true">DB</span>
+        <span>← Dipkamal Bhusal</span>
+      </a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="publications.html" class="nav-link active">Publications</a>
+          <a href="index.html#outside" class="nav-link">Outside Work</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="archive-main">
+    <div class="container">
+      <header class="archive-header">
+        <div class="section-kicker">Research · Complete Archive</div>
+        <h1>Publications</h1>
+        <p>
+          A complete list of the research I've worked on and contributed to over the years.
+        </p>
+      </header>
+
+      <div class="monograph-grid">
+        <aside class="section-rail">
+          <div class="control-group">
+            <div class="control-label">Focus Area</div>
+            <div class="topic-filters" id="topicFilters" role="group" aria-label="Filter publications by focus area">
+              <button data-topic="All" type="button" class="topic-btn active">All</button>
+              <button data-topic="Explainability" type="button" class="topic-btn">Explainability</button>
+              <button data-topic="LLM Security" type="button" class="topic-btn">LLM Security</button>
+              <button data-topic="Robustness" type="button" class="topic-btn">Robustness</button>
+              <button data-topic="Mentored" type="button" class="topic-btn">Mentored</button>
+            </div>
+          </div>
+
+          <div class="rail-footnote">
+            <div><span class="inline-mono">*</span> mentorship &amp; equal contribution</div>
+            <div style="margin-top: 8px;">
+              <a href="https://scholar.google.com/citations?user=AAxpmiMAAAAJ&hl=en" target="_blank" rel="noopener" class="editorial-link editorial-link--accent">Google Scholar ↗</a>
+            </div>
+          </div>
+        </aside>
+
+        <div>
+          <div class="pub-toolbar">
+            <div id="pubCountLabel" class="pub-count">Showing all 20 publications</div>
+            <a href="index.html" class="editorial-link" style="font-size: 13px;">← Back to homepage</a>
+          </div>
+          <div id="allPubList" class="quiet-list"></div>
+        </div>
+      </div>
+
+      <footer class="archive-footer">
+        <span>© 2026 Dipkamal Bhusal</span>
+        <a href="index.html" class="editorial-link editorial-link--accent">← Back to homepage</a>
+      </footer>
+    </div>
+  </main>
+
+  <script src="publications-data.js"></script>
+  <script>
+    (() => {
+      const state = {
+        topic: "All",
+        expanded: new Set(),
+        openBib: null,
+        copiedBibIdx: null
+      };
+
+      const allPubs = (window.PUBLICATIONS || []).slice().sort((a, b) => Number(b.year) - Number(a.year));
+      const listEl = document.getElementById("allPubList");
+      const countEl = document.getElementById("pubCountLabel");
+      const totalEl = document.getElementById("totalCount");
+      if (totalEl) totalEl.textContent = String(allPubs.length);
+
+      function render() {
+        const filtered = state.topic === "All"
+          ? allPubs
+          : allPubs.filter((p) => p.topics.includes(state.topic));
+
+        countEl.textContent = state.topic === "All"
+          ? `Showing all ${filtered.length} publications`
+          : `${state.topic} · ${filtered.length} of ${allPubs.length} publications`;
+
+        window.renderPublicationList(listEl, filtered, state, render);
+      }
+
+      document.querySelectorAll(".topic-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".topic-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.topic = btn.dataset.topic;
+          state.openBib = null;
+          state.copiedBibIdx = null;
+          render();
+        });
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

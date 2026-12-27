@@ -1,603 +1,429 @@
 <!DOCTYPE html>
-<!-- This site was created with Wowchemy. https://www.wowchemy.com -->
-<!-- Last Published: June 12, 2023 -->
-<html lang="en-us">
-
+<html lang="en">
 <head>
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta http-equiv="x-ua-compatible" content="IE=edge">
-  <meta name="generator" content="Wowchemy 5.7.0 for Hugo">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dipkamal Bhusal — Applied Scientist &amp; AI Researcher</title>
+  <meta name="description" content="Dipkamal Bhusal, Ph.D. — Applied Scientist II at Amazon Science (Seattle). Research in explainable AI, trustworthy deep learning, vision-language models, and LLM security. Co-founder of Paaila Technology." />
+  <meta name="author" content="Dipkamal Bhusal" />
+  <meta name="theme-color" content="#1B6B63" />
+  <link rel="canonical" href="https://dipkamal.github.io/" />
 
-  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-  <link rel="preload" as="style" href="assets/css2.css">
-  <link rel="stylesheet" href="assets/css2.css" media="all" onload='this.media="all"'>
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dipkamal Bhusal — Applied Scientist &amp; AI Researcher" />
+  <meta property="og:description" content="Applied Scientist II at Amazon Science. Ph.D. from RIT in explainable and reliable deep learning. Former co-founder of Paaila Technology." />
+  <meta property="og:url" content="https://dipkamal.github.io/" />
+  <meta property="og:image" content="https://dipkamal.github.io/assets/profile.jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="stylesheet" href="assets/vendor-bundle.min.16f785cdb553c8c4431db6775122af35.css" media="all"
-    onload='this.media="all"'>
-  <link rel="stylesheet" href="assets/academicons.min.css"
-    integrity="sha512-KlJCpRsLf+KKu2VQa5vmRuClRFjxc5lXO03ixZt82HZUk41+1I0bD8KBSA0fY290ayMfWYI9udIqeOWSu1/uZg=="
-    crossorigin="anonymous" media="all" onload='this.media="all"'>
-  <link rel="stylesheet" href="assets/wowchemy.0f229d4b7ebad1917a9a357cba2effab.css">
-  <link rel="stylesheet" href="assets/github-light.min.css" title="hl-light" media="all">
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B6B63'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%23FFFDF9'%3EDB%3C/text%3E%3C/svg%3E" />
 
-  <!-- Remove the dark mode stylesheet -->
-  <!-- <link rel="stylesheet" href="assets/dracula.min.css" title="hl-dark" media="print" onload='this.media="all"' disabled=""> -->
+  <!-- Curated Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <meta name="author" content="Dipkamal Bhusal">
-  <meta name="description" content="Academic website of Dipkamal Bhusal.">
-  <link rel="canonical" href="https://dipkamal.github.io/">
-  <meta name="theme-color" content="#fff">
-  <meta property="twitter:card" content="summary">
-  <meta property="twitter:site" content="@ThomasGultzow">
-  <meta property="twitter:creator" content="@ThomasGultzow">
-  <meta property="twitter:image"
-    content="https://thomasgultzow.com/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png">
-  <meta property="og:site_name" content="Dipkamal Bhusal">
-  <meta property="og:url" content="https://">
-  <meta property="og:title" content="Dipkamal Bhusal">
-  <meta property="og:description" content="The personal academic website of Dipkamal Bhusal.">
-  <meta property="og:image"
-    content="https://thomasgultzow.com/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png">
-  <meta property="og:locale" content="en-us">
-  <meta property="og:updated_time" content="2023-05-15T09:10:01+00:00">
-  <script
-    type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","potentialAction":{"@type":"SearchAction","target":"https://thomasgultzow.com?q={search_term_string}","query-input":"required name=search_term_string"},"url":"https://dipkamal.github.io/"}</script>
-  <script src="assets/netlify-identity-widget.js"></script>
-  <link rel="alternate" href="https://shresthasagar.github.io/index.xml" type="application/rss+xml" title="Sagar Shrestha">
-  <script src="https://kit.fontawesome.com/b4dfb6d676.js" crossorigin="anonymous"></script>
-
-
-  <title>Dipkamal Bhusal</title>
-
-  <style type="text/css">
-    body {
-      background-color: #fff !important; /* Force background to white */
-      color: #000 !important;             /* Force text color to black */
-    }
-    p {
-      font-size: 16px;
-      text-align: justify;
-    }
-
-    /* Override dark mode preferences */
-    @media (prefers-color-scheme: dark) {
-      body {
-        background-color: #fff !important;
-        color: #000 !important;
-      }
-    }
-
-    .medium-zoom-overlay {
-      position: fixed;
-      top: 0;
-      right: 0;
-      bottom: 0;
-      left: 0;
-      opacity: 0;
-      transition: opacity .3s;
-      will-change: opacity
-    }
-
-    .medium-zoom--opened .medium-zoom-overlay {
-      cursor: pointer;
-      cursor: zoom-out;
-      opacity: 1
-    }
-
-    .medium-zoom-image {
-      cursor: pointer;
-      cursor: zoom-in;
-      transition: transform .3s cubic-bezier(.2, 0, .2, 1) !important
-    }
-
-    .medium-zoom-image--hidden {
-      visibility: hidden
-    }
-
-    .medium-zoom-image--opened {
-      position: relative;
-      cursor: pointer;
-      cursor: zoom-out;
-      will-change: transform
-    }
-
-    .paper-title {
-      font-family: Arial, sans-serif;
-      font-size: 24px;
-      /* font-weight: bold; */
-      margin-top: 20px;
-      margin-bottom: 20px;
-    }
-
-    .profile {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-  </style>
-  <!-- <link rel="prefetch" href="https://thomasgultzow.com/"> -->
+  <link rel="stylesheet" href="styles.css?v=2026" />
 </head>
+<body>
+  <a href="#main" class="sr-only">Skip to main content</a>
 
-<body id="top" data-spy="scroll" data-offset="70" data-target="#navbar-main"  style="font-size: 18px;">
-<div>
-  <!-- Comment out scripts that might switch themes -->
-  <!-- <script src="assets/wowchemy-init.min.ec9d49ca50e4b80bdb08f0417a28ed84.js"></script> -->
-  <div class="page-header header--fixed">
-    <header>
-      <nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
-        <!-- make the navbar fit in the middle 8 columns out of 12. And make all the list items align to the right -->
-        <div class="container-xl col-lg-8">
-          <div class="d-none d-lg-inline-flex"><a class="navbar-brand" href="https://dipkamal.github.io/">Dipkamal Bhusal</a></div><button type="button" class="navbar-toggler" data-toggle="collapse"
-            data-target="#navbar-content" aria-controls="navbar-content" aria-expanded="false"
-            aria-label="Toggle navigation">
-            <span><i class="fas fa-bars"></i></span></button>
-          <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none"><a class="navbar-brand"
-              href="https://dipkamal.github.io/">Dipkamal Bhusal</a></div>
-          <div class="navbar-collapse main-menu-item collapse justify-content-end" id="navbar-content">
-            <ul class="navbar-nav d-md-inline-flex">
-              <li class="nav-item"><a class="nav-link active" href="#about"
-                  data-target="#about"><span>About me</span></a></li>
-              <li class="nav-item"><a class="nav-link" href="#featured"
-                  data-target="#featured"><span>Research</span></a></li>
-              <li class="nav-item"><a class="nav-link" href="#blogs"
-                  data-target="#blogs"><span>Blogs</span></a></li>
-              <li class="nav-item"><a class="nav-link" href="assets/cv.pdf" target="_blank"
-                  rel="noopener"><span>CV</span></a></li>
-            </ul>
+  <!-- Minimal Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-link" aria-label="Dipkamal Bhusal">
+        <span class="brand-mark" aria-hidden="true">DB</span>
+        <span>Dipkamal Bhusal</span>
+      </a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#research" class="nav-link" data-nav="research">Research</a>
+          <a href="#outside" class="nav-link" data-nav="outside">Outside Work</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO: Minimal Editorial Intro (Left) + Bright Framed Portrait (Right) -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-heading-group">
+            <h1 class="hero-title">Dipkamal Bhusal</h1>
+            <p class="hero-subtitle">Applied Scientist II at Amazon Science · Ph.D., RIT</p>
+          </div>
+
+          <div class="hero-bio">
+            <p>
+              I work on trust, safety, and integrity for Amazon's e-commerce platform, building AI models for abuse detection and prevention. My Ph.D. research focused on designing principled tools that make modern AI systems more transparent, robust, and reliable, with work spanning explainable &amp; adversarial deep learning, vision-language models, and LLM security.
+            </p>
+            <p>
+              I earned my Ph.D. at <strong>Rochester Institute of Technology</strong>. Before academia, I spent five years in Kathmandu as co-founder of <strong>Paaila Technology</strong>, building service robots and AI products with a team of 20+ people.
+            </p>
+          </div>
+
+          <!-- Clean Links -->
+          <div class="link-row">
+            <a href="https://scholar.google.com/citations?user=AAxpmiMAAAAJ&hl=en" target="_blank" rel="noopener" class="editorial-link">Google Scholar ↗</a>
+            <a href="https://www.linkedin.com/in/dipkamal/" target="_blank" rel="noopener" class="editorial-link">LinkedIn ↗</a>
           </div>
         </div>
-      </nav>
-    </header>
-  </div>
-  
-  <div class="page-body"><span class="js-widget-page d-none"></span>
-    <section id="about" class="home-section">
-      <div class="home-section-bg"></div>
-      <div class="container col-lg-8">
-        
-        <div class="row">
-  <div class="col-lg-8">
-    <h2>Dipkamal Bhusal, Ph.D.</h2>
-    <div class="article-style">
-      <p >
-              I completed my PhD at the Golisano College of Computing and Information Sciences, Rochester Institute of Technology (RIT). My doctoral research focused on reliable deep learning, with a specialized emphasis on explainable machine learning.
-</p>
-              <p >
-              Prior to my PhD, I obtained my Master's in Information Engineering at Pulchowk Campus, Tribhuvan University (Nepal) in 2021 with a core focus on machine learning for medical diagnosis. I graduated as an electronics and communication engineer from Pulchowk Campus, Tribhuvan University (Nepal) in 2016.
-</p>
 
-<p >
-From 2016-2021, I was involved as a co-founder of <a href="https://paailatechnology.com/" target="_blank" rel="noopener">Paaila Technology</a>, a robotics and AI startup based in Kathmandu, that worked on the development of service robots, and chatbots. Throughout my tenure, I played multifaceted roles as a developer, project manager, and director. 
-You can read more about Paaila Technology <a href="https://dipkamal.github.io/blogs/my_startup_story.html" target="_blank" rel="noopener">here</a>. Before pursuing my PhD, I was also involved as a
- lecturer of computer science at <a href="https://iimscollege.edu.np/" target="_blank" rel="noopener"> IIMS College</a>, Kathmandu from 2020 to 2021.
-</p >
-      <p>Outside work, I love to play guitar and enjoy writing songs. I love exploring films from around the world, always keen on discovering hidden gems 
-        beyond mainstream hits.
-</p>
-    </div>
-  </div>
-  <div class="col-lg-4 d-flex justify-content-center">
-    <div id="profile">
-      <img src="assets/profile.jpeg" alt="Dipkamal Bhusal" width="400" height="400">
-      <ul class="network-icon" aria-hidden="true">
-        <li><a href="mailto:db1702@rit.edu" aria-label="envelope">
-          <i class="fas fa-envelope big-icon"></i></a></li>  
-        <li><a href="https://scholar.google.com/citations?user=AAxpmiMAAAAJ&hl=en" target="_blank"
-            rel="noopener" aria-label="graduation-cap"><i class="fas fa-graduation-cap big-icon"></i></a></li>
-        <li><a href="https://www.linkedin.com/in/dipkamal/" target="_blank" rel="noopener"
-            aria-label="linkedin"><i class="fab fa-linkedin big-icon"></i></a></li>
-        <li><a href="https://github.com/dipkamal" target="_blank" rel="noopener" aria-label="github"><i
-              class="fab fa-github big-icon"></i></a></li>
-      </ul>
-    </div>
-  </div>
-</div>
+        <!-- Right: Bright, Cleanly Framed Portrait -->
+        <figure class="hero-portrait">
+          <div class="portrait-frame" id="portraitFrame">
+            <img
+              src="assets/profile.jpeg?v=2026b"
+              alt="Portrait of Dipkamal Bhusal"
+              class="portrait-img"
+              width="320"
+              height="400"
+              onerror="document.getElementById('portraitFrame').classList.add('is-fallback')"
+            />
+            <div class="portrait-fallback" aria-hidden="true">
+              <div class="portrait-monogram">DB</div>
+              <div class="portrait-fallback-note">assets/profile.jpeg</div>
+            </div>
+          </div>
+        </figure>
       </div>
     </section>
 
-    <!-- <section id="news" class="home-section">
-      <div class="home-section-bg"></div>
-      <div class="container col-7">
-        <h2 class="mb-0">News</h2>
-        <div class="row">
-            <table class="table table-sm table-borderless">
-              <tbody>
-                <tr>
-                  <th scope="row">Jan, 2024</th>
-                  <td>One work on unsupervised domain translation has been accepted at ICLR 2024.</td>
-                </tr>
-              </tbody>
-            </table>
+    <div class="container"><hr class="section-rule" /></div>
+
+    <!-- 01 · RESEARCH -->
+    <section id="research" class="monograph-section reveal">
+      <div class="container monograph-grid">
+        <aside class="section-rail">
+          <div>
+            <div class="section-kicker">01 / Research</div>
+            <h2 class="section-title">Publications</h2>
+            <p class="section-desc">
+              Explainability, adversarial robustness, and reliable LLM evaluation.
+            </p>
+          </div>
+        </aside>
+
+        <div>
+          <div class="pub-toolbar">
+            <div id="pubCountLabel" class="pub-count">Selected (5 of 20)</div>
+            <a href="publications.html" class="text-action-btn" style="text-decoration: none;">All 20 publications →</a>
+          </div>
+          <div id="pubList" class="quiet-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><hr class="section-rule" /></div>
+
+    <!-- 02 · TRAJECTORY (Visual Graph Spine) -->
+    <section id="trajectory" class="monograph-section reveal">
+      <div class="container monograph-grid">
+        <aside class="section-rail">
+          <div>
+            <div class="section-kicker">02 / Trajectory</div>
+            <h2 class="section-title">The Journey</h2>
+            <p class="section-desc">
+              Kathmandu to Rochester to Seattle.
+            </p>
+          </div>
+
+          <div class="trajectory-legend" aria-label="Trajectory track legend">
+            <span class="legend-item"><span class="legend-dot legend-dot--industry"></span>Industry &amp; Startup</span>
+            <span class="legend-item"><span class="legend-dot legend-dot--research"></span>Research &amp; Academia</span>
+          </div>
+        </aside>
+
+        <div class="graph-timeline">
+          <article class="graph-row">
+            <div class="graph-date">May 2026 –<br />Present</div>
+            <div class="graph-node-col">
+              <div class="graph-node graph-node--industry graph-node--current" title="Amazon Science">AMZN</div>
+            </div>
+            <div class="graph-card">
+              <div class="graph-date-mobile">May 2026 – Present</div>
+              <div class="graph-card-head">
+                <h3 class="graph-role">Applied Scientist II</h3>
+                <span class="graph-loc">Seattle, WA</span>
+              </div>
+              <div class="graph-org graph-org--industry">Amazon Science</div>
+              <p class="graph-desc">
+                Building AI models for abuse detection and prevention across Amazon's e-commerce trust, safety, and integrity systems.
+              </p>
+            </div>
+          </article>
+
+          <article class="graph-row">
+            <div class="graph-date">Oct 2025 –<br />Jan 2026</div>
+            <div class="graph-node-col">
+              <div class="graph-node graph-node--industry" title="Amazon Science Intern">AMZN</div>
+            </div>
+            <div class="graph-card">
+              <div class="graph-date-mobile">Oct 2025 – Jan 2026</div>
+              <div class="graph-card-head">
+                <h3 class="graph-role">Applied Scientist Intern</h3>
+                <span class="graph-loc">Tempe, AZ</span>
+              </div>
+              <div class="graph-org graph-org--industry">Amazon Science</div>
+              <p class="graph-desc">
+                Multi-stage VLM inference pipeline for document layout intelligence using anchor classes and self-verification.
+              </p>
+            </div>
+          </article>
+
+          <article class="graph-row">
+            <div class="graph-date">Jul 2025 –<br />Oct 2025</div>
+            <div class="graph-node-col">
+              <div class="graph-node graph-node--industry" title="Athena Software Group">ATH</div>
+            </div>
+            <div class="graph-card">
+              <div class="graph-date-mobile">Jul 2025 – Oct 2025</div>
+              <div class="graph-card-head">
+                <h3 class="graph-role">Research Scientist Intern</h3>
+                <span class="graph-loc">Remote</span>
+              </div>
+              <div class="graph-org graph-org--industry">Athena Software Group</div>
+              <p class="graph-desc">
+                Built <span class="inline-mono">AthenaBench</span>, a dynamic benchmark for LLM reliability in Cyber Threat Intelligence (ACSAC CTI-Workshop 2025).
+              </p>
+            </div>
+          </article>
+
+          <article class="graph-row">
+            <div class="graph-date">Aug 2021 –<br />Apr 2026</div>
+            <div class="graph-node-col">
+              <div class="graph-node graph-node--research" title="Rochester Institute of Technology">RIT</div>
+            </div>
+            <div class="graph-card">
+              <div class="graph-date-mobile">Aug 2021 – Apr 2026</div>
+              <div class="graph-card-head">
+                <h3 class="graph-role">Ph.D. in Computing &amp; Information Science</h3>
+                <span class="graph-loc">Rochester, NY</span>
+              </div>
+              <div class="graph-org">Rochester Institute of Technology · Advisor: Nidhi Rastogi</div>
+              <p class="graph-desc">
+                Thesis: <em>Towards Reliable &amp; Trustworthy Deep Learning through Explainability and Interpretability</em>.
+              </p>
+            </div>
+          </article>
+
+          <article class="graph-row">
+            <div class="graph-date">Sep 2020 –<br />Aug 2021</div>
+            <div class="graph-node-col">
+              <div class="graph-node graph-node--research" title="IIMS College">IIMS</div>
+            </div>
+            <div class="graph-card">
+              <div class="graph-date-mobile">Sep 2020 – Aug 2021</div>
+              <div class="graph-card-head">
+                <h3 class="graph-role">Lecturer in Computer Science</h3>
+                <span class="graph-loc">Kathmandu, Nepal</span>
+              </div>
+              <div class="graph-org">IIMS College</div>
+              <p class="graph-desc">
+                Taught undergraduate BSc. IT courses in Introduction to Python and Machine Learning.
+              </p>
+            </div>
+          </article>
+
+          <article class="graph-row">
+            <div class="graph-date">Oct 2019 –<br />Aug 2021</div>
+            <div class="graph-node-col">
+              <div class="graph-node graph-node--research" title="Tribhuvan University, Pulchowk Campus">TU</div>
+            </div>
+            <div class="graph-card">
+              <div class="graph-date-mobile">Oct 2019 – Aug 2021</div>
+              <div class="graph-card-head">
+                <h3 class="graph-role">M.Sc. in Information &amp; Communication Engineering</h3>
+                <span class="graph-loc">Lalitpur, Nepal</span>
+              </div>
+              <div class="graph-org">Tribhuvan University, Pulchowk Campus</div>
+              <p class="graph-desc">
+                Full graduate scholarship. Thesis on multi-label classification of thoracic diseases using DenseNet on chest radiographs.
+              </p>
+            </div>
+          </article>
+
+          <article class="graph-row">
+            <div class="graph-date">Dec 2016 –<br />Jun 2021</div>
+            <div class="graph-node-col">
+              <div class="graph-node graph-node--industry" title="Paaila Technology">PAA</div>
+            </div>
+            <div class="graph-card">
+              <div class="graph-date-mobile">Dec 2016 – Jun 2021</div>
+              <div class="graph-card-head">
+                <h3 class="graph-role">Co-founder</h3>
+                <span class="graph-loc">Kathmandu, Nepal</span>
+              </div>
+              <div class="graph-org graph-org--industry">Paaila Technology</div>
+              <p class="graph-desc">
+                Built service robots, face recognition, and speech synthesis while scaling a 20+ person team—and launched <em>Naulo</em>, a fully robotic restaurant in Durbar Marg, Kathmandu (2018; since closed). Winner of <em>Best Startup of Nepal</em> (2017), <em>Most Creative Business of Nepal</em> (2018), and Nepal's <em>National ICT Innovation Award</em> (2019).
+              </p>
+            </div>
+          </article>
+
+          <article class="graph-row">
+            <div class="graph-date">Oct 2012 –<br />Oct 2016</div>
+            <div class="graph-node-col">
+              <div class="graph-node graph-node--research" title="Tribhuvan University, Pulchowk Campus">TU</div>
+            </div>
+            <div class="graph-card">
+              <div class="graph-date-mobile">Oct 2012 – Oct 2016</div>
+              <div class="graph-card-head">
+                <h3 class="graph-role">B.E. in Electronics &amp; Communication Engineering</h3>
+                <span class="graph-loc">Lalitpur, Nepal</span>
+              </div>
+              <div class="graph-org">Tribhuvan University, Pulchowk Campus</div>
+              <p class="graph-desc">
+                Full undergraduate scholarship. Final-year thesis: built a voice-command object-recognizing robot using speech and image feature extraction.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><hr class="section-rule" /></div>
+
+    <!-- 03 · MENTORSHIP & SERVICE -->
+    <section id="mentorship" class="monograph-section reveal">
+      <div class="container monograph-grid">
+        <aside class="section-rail">
+          <div>
+            <div class="section-kicker">03 / Community</div>
+            <h2 class="section-title">Mentorship &amp; Service</h2>
+            <p class="section-desc">
+              Student mentorship, peer reviewing, and teaching.
+            </p>
+          </div>
+        </aside>
+
+        <div class="mentorship-stack">
+          <div>
+            <h3 class="sub-heading">Researchers Mentored</h3>
+            <div class="mentee-table">
+              <div class="mentee-row">
+                <div class="mentee-name">Ayushi Mehrotra <span class="mentee-affil">(Caltech)</span></div>
+                <div class="mentee-topic">Interaction-based feature attribution (H-Sets) &amp; concept defenses</div>
+                <div class="mentee-outcome">CVPR '26 · NeurIPS WS</div>
+              </div>
+              <div class="mentee-row">
+                <div class="mentee-name">Derek Peng <span class="mentee-affil">(UC Berkeley)</span></div>
+                <div class="mentee-topic">Interpretability-based defense against adversarial patches</div>
+                <div class="mentee-outcome">NeurIPS WS '25</div>
+              </div>
+              <div class="mentee-row">
+                <div class="mentee-name">Ryan Yang <span class="mentee-affil">(Brown Univ.)</span></div>
+                <div class="mentee-topic">Vision-language guided cognitive attention alignment</div>
+                <div class="mentee-outcome">NeurIPS WS '25</div>
+              </div>
+              <div class="mentee-row">
+                <div class="mentee-name">Sanish Suwal <span class="mentee-affil">(RIT, MS CS)</span></div>
+                <div class="mentee-topic">Post-hoc explanations and concept coherence under pruning</div>
+                <div class="mentee-outcome">NeurIPS WS '25</div>
+              </div>
+              <div class="mentee-row">
+                <div class="mentee-name">Sayali Kale &amp; Achyut Kulkarni</div>
+                <div class="mentee-topic">MS Data Science capstone on concept explanations (RIT)</div>
+                <div class="mentee-outcome mentee-outcome--muted">Fall 2024</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="sub-heading">Reviewing &amp; Teaching</h3>
+            <div class="service-list">
+              <p><strong>Program Committee:</strong> IEEE SATML 2025.</p>
+              <p><strong>Conference Reviewer:</strong> NeurIPS (2025, 2026), CVPR 2026, ECCV 2026, WACV 2026, IEEE SATML 2025, CogInterp &amp; ATTRIB Workshops.</p>
+              <p><strong>Journal Reviewer:</strong> JAIR, IEEE Transactions on AI, Computational Linguistics, Pattern Recognition, Sensors.</p>
+              <p><strong>Teaching:</strong> Lecturer, Explainable AI (DSCI 789, RIT); Lecturer, Python &amp; ML (IIMS College).</p>
+            </div>
           </div>
         </div>
       </div>
-    </section> -->
+    </section>
 
-
-    <section id="featured" class="home-section">
-      <div class="container col-lg-8">
-        <!-- <div class="row"> -->
-          <div style="padding-bottom:20px">
-            <h2><b>Select Publications</b></h2>
-            </br>
+    <!-- 04 · OUTSIDE WORK: Writing & Poetry, Music, World Cinema -->
+    <section id="outside" class="sunlit-band">
+      <div class="container sunlit-inner">
+        <div class="monograph-grid">
+          <div>
+            <div class="section-kicker">04 / Outside Work</div>
+            <h2 class="section-title">Poetry, Music &amp; Cinema</h2>
           </div>
-          <div style="padding-bottom: 60px;">
-            <div class="row">
 
-              <div class="col-lg-4 profile center" >
-                <img src="assets/paper_figures/cvpr.png" height="400" width="400">
-              </div>
-              <div class="col-lg-8">
-                <div class="paper-title" style="margin-top:0px;">H-Sets: Hessian-Guided Discovery of Set-Level Feature Interactions in Image Classifiers
-</div>
-                <p class="blue" style="margin-top:0px; margin-bottom:0px;">
-                  Ayushi Mehrotra, <b>Dipkamal Bhusal (Equal Contribution)</b>, Nidhi Rastogi
-                </p>                <p><i>The IEEE/CVF Conference on Computer Vision and Pattern Recognition (2026)</i></p>
-                <p align="justify">
-                  I mentored Ayushi on developing a new attribution framework designed to uncover feature interactions in image classifiers. 
-                  Our method "𝗛-𝗦𝗲𝘁𝘀" discovers and attributes higher-order interactions by leveraging pixel-level Hessian computations grounded in spatial priors from SAM. 
-                  Our approach ensures post-hoc explanations satisfy core attribution axioms, resulting in saliency maps that are sparser and more faithful than 
-                  existing methods.
-              </p>
-              <div class="center">
-                <p>
-                  Paper (Coming Soon)|
-                  Code (Coming Soon)
+          <div>
+            <p class="sunlit-lead">
+              Away from work, I write personal reflections and <em>poetry</em>, play guitar and write songs, and spend quiet evenings exploring <em>world cinema</em>.
+            </p>
+
+            <div class="sunlit-columns">
+              <div class="sunlit-card">
+                <div class="sunlit-card-label">Writing</div>
+                <div class="sunlit-card-title">Poetry &amp; Prose</div>
+                <p class="sunlit-card-text">
+                  Essays and poems along the way.
                 </p>
+                <div class="sunlit-card-links">
+                  <a href="writing.html" class="editorial-link editorial-link--accent">Read →</a>
+                </div>
               </div>
-              </div>
-            </div>
-          </div>
-          
-          
-          <div style="padding-bottom: 60px;">
-            <div class="row">
 
-              <div class="col-lg-4 profile center" >
-                <img src="assets/paper_figures/neurips.png" height="450" width="400">
-              </div>
-              <div class="col-lg-8">
-                <div class="paper-title" style="margin-top:0px;">FACE: Faithful Automatic Concept Extraction</div>
-                <p class="blue" style="margin-top:0px; margin-bottom:0px;">
-                  <b>Dipkamal Bhusal</b>, Michael Clifford, Sara Rampazzi, Nidhi Rastogi
-                </p>                <p><i> 40th Annual Conference on Neural Information Processing Systems (NeurIPS) 2025 </i></p>
-                <p align="justify">
-                 In this work, we propose FACE (Faithful Automatic Concept Extraction), a novel framework that augments Non-negative Matrix Factorization (NMF) with a Kullback-Leibler (KL) 
-                  divergence regularization term to ensure alignment between the model’s original and concept-based predictions. 
-                  Unlike prior methods that operate solely on encoder activations, FACE incorporates classifier 
-                  supervision during concept learning, enforcing predictive consistency and enabling faithful explanations.
-                  </p>
-              <div class="center">
-                <p>
-                    <a class="link" href="https://openreview.net/pdf?id=ssocZIfk94">Paper</a> | 
-                    <a class="link" href="https://github.com/dipkamal/FACE">Code</a>
-                    </p>
-              </div>
-              </div>
-            </div>
-          </div>
-
-          <div style="padding-bottom: 60px;">
-            <div class="row">
-
-              <div class="col-lg-4 profile center" >
-                <img src="assets/paper_figures/neurips.png" height="450" width="400">
-              </div>
-              <div class="col-lg-8">
-                <div class="paper-title" style="margin-top:0px;">Learning to Look: Cognitive Attention Alignment with Vision-Language Models</div>
-                <p class="blue" style="margin-top:0px; margin-bottom:0px;">
-                  Ryan L. Yang, <b>Dipkamal Bhusal (Equal Contribution)</b>, Nidhi Rastogi
-                </p>                <p><i> First Workshop on CogInterp: Interpreting Cognition in Deep Learning Models (NeurIPS 2025) </i></p>
-                <p align="justify">
-                  In this work, I mentored Ryan Yang, an undergraduate from Brown University who joined RIT for summer research. 
-                  This project tackles a core challenge in deep learning interpretability, ensuring models are "right for the right reasons", 
-                  by introducing a scalable framework that uses a vision-language model 
-                  to extract semantic attention, training the model to ground its predictions in the correct evidence. 
-
-                  </p>
-              <div class="center">
-                <p>
-                    <a class="link" href="https://arxiv.org/pdf/2509.21247?">Paper</a> | 
-                    <a class="link" href="https://github.com/ryanlyang/LearningToLook/">Code</a>
-                    </p>
-              </div>
-              </div>
-            </div>
-          </div>
-
-
-          <div style="padding-bottom: 60px;">
-            <div class="row">
-              <div class="col-lg-4 profile center" >
-                <img src="assets/paper_figures/neurips.png" height="450" width="400">
-              </div>
-              <div class="col-lg-8">
-                <div class="paper-title" style="margin-top:0px;">Concept-Based Masking: A Patch-Agnostic Defense Against Adversarial Patch Attacks</div>
-                <p class="blue" style="margin-top:0px; margin-bottom:0px;">
-                  Ayushi Mehrotra, Derek Peng, <b>Dipkamal Bhusal (Mentorship)</b>, Nidhi Rastogi
-                </p>                <p><i> Workshop: Reliable ML from Unreliable Data. (NeurIPS 2025) </i></p>
-                <p align="justify">
-                  In this work, I mentored Ayushi and Derek, to design a patch agnostic defense against adversarial patch attack
-                  that leverages concept-based explanations to identify and suppress the most influential concept activation vectors, thereby neutralizing patch effects without explicit detection. 
-                  Our method achieves higher robust and clean accuracy than the state-of-the-art PatchCleanser. 
-                  </p>
-              <div class="center">
-                <p>
-                    <a class="link" href="https://arxiv.org/pdf/2510.04245?">Paper</a> | 
-                    <a class="link" href="https://github.com/ayushimehrotra/concept-masked-defense">Code</a>
-                    </p>
-              </div>
-              </div>
-            </div>
-          </div>
-
-          <div style="padding-bottom: 60px;">
-            <div class="row">
-              <div class="col-lg-4 profile center" >
-                <img src="assets/paper_figures/neurips.png" height="450" width="400">
-              </div>
-              <div class="col-lg-8">
-                <div class="paper-title" style="margin-top:0px;">Do Sparse Subnetworks Exhibit Cognitively Aligned Attention? Effects of Pruning on Saliency Map Fidelity, Sparsity, and Concept Coherence</div>
-                <p class="blue" style="margin-top:0px; margin-bottom:0px;">
-                  Sanish Suwal, <b>Dipkamal Bhusal (Equal Contribution)</b>, Michael Clifford, Nidhi Rastogi
-                </p>                <p><i> Workshop: First Workshop on CogInterp: Interpreting Cognition in Deep Learning Models. (NeurIPS 2025) </i></p>
-                <p align="justify">
-                  In this work, I mentored Sanish where we investigated how magnitude-based pruning followed
-by fine-tuning affects both low-level saliency maps and high-level concept representations. </p>
-              <div class="center">
-                <p>
-                    <a class="link" href="https://arxiv.org/pdf/2509.21387">Paper</a> | 
-                    <a class="link" href="https://github.com/sanishsuwal7/Neurips-CogInterp/">Code</a>
-                    </p>
-              </div>
-              </div>
-            </div>
-          </div>
-          <div style="padding-bottom: 60px;">
-            <div class="row">
-
-              <div class="col-lg-4 profile center" >
-                <img src="assets/paper_figures/acsac.webp" height="400" width="400">
-              </div>
-              <div class="col-lg-8">
-                <div class="paper-title" style="margin-top:0px;">SECURE: Benchmarking Large Language Models for Cybersecurity</div>
-                <p class="blue" style="margin-top:0px; margin-bottom:0px;">
-                  <b> Dipkamal Bhusal</b>, Md Tanvirul Alam, Le Nguyen, Ashim Mahara, Zachary Lightcap, Rodney, Romy, Grace, Benjamin, Nidhi Rastogi 
-                  </p>                <p><i>40th Annual Computer Security Applications Conference (ACSAC) 2024 </i></p>
-                <p align="justify">
-                  Large Language Models (LLMs) have demonstrated potential in cybersecurity applications but suffer from 
-                  hallucinations and a lack of truthfulness. Existing benchmarks provide general evaluations but do not 
-                  sufficiently address the practical and applied aspects of cybersecurity-specific tasks. 
-                  To address this gap, we introduce the SECURE (Security Extraction, Understanding & Reasoning Evaluation), a benchmark designed to assess LLMs performance in
-realistic cybersecurity scenarios. 
-              </p>
-              <div class="center">
-                <p>
-                  <a class="link" href="https://arxiv.org/pdf/2405.20441">Paper</a> |
-                  <a class="link" href="https://github.com/aiforsec/SECURE">Code</a>
+              <div class="sunlit-card">
+                <div class="sunlit-card-label">Music</div>
+                <div class="sunlit-card-title">Guitar &amp; Covers</div>
+                <p class="sunlit-card-text">
+                  Songs I sing and play—judge kindly.
                 </p>
+                <div class="sunlit-card-links">
+                  <a href="music.html" class="editorial-link editorial-link--accent">Listen →</a>
+                </div>
               </div>
-              </div>
-            </div>
-          </div>
-          
-          <div style="padding-bottom: 60px;">
-            <div class="row">
-              
 
-              <div class="col-lg-4 profile center" >
-                <img src="assets/paper_figures/neurips.png" height="400" width="400">
-              </div>
-              <div class="col-lg-8">
-                <div class="paper-title" style="margin-top:0px;">Ctibench: A benchmark for evaluating llms in cyber threat intelligence</div>
-                <p class="blue" style="margin-top:0px; margin-bottom:0px;">
-                  Md Tanvirul Alam, <b>Dipkamal Bhusal (Equal Contribution)</b>, Le Nguyen, Nidhi Rastogi
-                </p>   
-                 <p><i> 39th Annual Conference on Neural Information Processing Systems (NeurIPS) 2024 </i></p>
-                <p align="justify">
-                We extend the knowledge intensive LLM evaluation framework proposed in SECURE and evaluate LLMs in CTI-specific tasks. 
-                Cyber threat intelligence (CTI) is crucial in today’s cybersecurity landscape, providing essential insights to 
-                understand and mitigate the ever-evolving cyber threats. CTIBench is a benchmark designed to assess LLMs’ performance in CTI applications.
-              </p>
-              <div class="center">
-                <p>
-                  <a class="link" href="https://proceedings.neurips.cc/paper_files/paper/2024/file/5acd3c628aa1819fbf07c39ef73e7285-Paper-Datasets_and_Benchmarks_Track.pdf">Paper</a> |
-                  <a class="link" href="https://github.com/aiforsec/cti-bench">Code</a>
+              <div class="sunlit-card">
+                <div class="sunlit-card-label">Cinema</div>
+                <div class="sunlit-card-title">World Film</div>
+                <p class="sunlit-card-text">
+                  A growing notebook of films I've loved.
                 </p>
-              </div>
-              </div>
-            </div>
-          </div>
-          
-          <div style="padding-bottom: 60px;">
-            <div class="row">
-              
-
-              <div class="col-lg-4 profile center">
-                <img src="assets/paper_figures/eurosp.jpg" height="400" width="400" alt="OCT Super-Resolution">
-              </div>
-              <div class="col-lg-8">
-                <div class="paper-title">PASA: Attack Agnostic Unsupervised Adversarial Detection using Prediction & Attribution Sensitivity Analysis</div>
-                <p class="blue" style="margin-top:0px; margin-bottom:0px;">
-                  <b>Dipkamal Bhusal</b>, Md Tanvirul Alam, Monish K. , Michael Clifford, Sara Rampazzi, Nidhi Rastogi
-                </p>
-                <p><i>9th IEEE European Symposium on Security and Privacy (EuroS&P) 2024</i></p>
-                <p align="justify">
-                We develop a practical method for utilizing sensitivity of model prediction and feature attribution to detect adversarial samples. Our method, PASA, requires the computation of two test statistics using model prediction and feature attribution and can reliably detect adversarial samples using thresholds learned from benign samples.                <div class="center">
-                  <p>
-                    <a class="link" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10629020&casa_token=Pn6Vi4G4-A0AAAAA:5ykwflSmM5vub-w1YMqOqZH_Py_yjatPpscqZXKW3Hh7JK0zphwO2jk4qFVXuVkEqNLSpHg&tag=1">Paper</a> | 
-                    <a class="link" href="https://github.com/dipkamal/PASA">Code</a>
-                    </p>
+                <div class="sunlit-card-links">
+                  <a href="cinema.html" class="editorial-link editorial-link--accent">Open notebook →</a>
                 </div>
               </div>
             </div>
           </div>
-          <div style="padding-bottom: 60px;">
-            <div class="row">
-              <div class="col-lg-4 profile center">
-                  <img src="assets/paper_figures/ares.png" height="400" width="400">
-              </div>
-              <div class="col-lg-8">
-                <div class="paper-title" style="margin-top:0px;">SoK: Modeling Explainability in Security Analytics for Interpretability, Trustworthiness, and Usability</div>
-                <p class="blue" style="margin-top:0px; margin-bottom:0px;">
-                  <b>Dipkamal Bhusal</b>, Rosalyn Shin, Ajay Ashok Shewale, Monish Kumar Manikya Veerabhadran, Michael Clifford, Sara Rampazzi, Nidhi Rastogi
-                </p>
-                <p><i>18th International Conference on Availability, Reliability and Security(<b>ARES</b>) 2023 </i></p>
-                <p align="justify">
-                  This paper provides a comprehensive analysis of explainable methods and demonstrates their efficacy in three distinct security applications: anomaly detection using system logs, malware prediction, and detection of adversarial images. Our quantitative and qualitative analysis reveals serious limitations and concerns in state-of-the-art explanation methods in all three applications.</p>
-                <div class="center">
-                  <p>
-                    <a class="link" href="https://arxiv.org/pdf/2210.17376">Paper</a> |
-                    <a class="link" href="https://github.com/dipkamal/XAI_for_Security_ARES23">Code</a>
-                  </p>
-                </div>
-              </div>
+        </div>
+
+        <!-- Contact & Colophon -->
+        <footer id="contact" class="sunlit-footer">
+          <div>
+            <div class="section-kicker">Get in touch</div>
+            <p class="contact-note">
+              Always happy to talk XAI, trustworthy ML, AI safety and evaluation, mentoring, or swap film and music picks.
+            </p>
+            <div class="contact-email-display">
+              <span class="contact-email-text" aria-label="Email address: dipkamal at amazon dot com">dipkamal [at] amazon [dot] com</span>
+              <button type="button" class="copy-pill" data-copy-email id="footer-copy-email" aria-label="Copy email address">Copy email</button>
+            </div>
+            <div class="footer-links">
+              <a href="https://scholar.google.com/citations?user=AAxpmiMAAAAJ&hl=en" target="_blank" rel="noopener" class="editorial-link">Google Scholar ↗</a>
+              <a href="https://www.linkedin.com/in/dipkamal/" target="_blank" rel="noopener" class="editorial-link">LinkedIn ↗</a>
             </div>
           </div>
-      
+
+          <div class="footer-colophon">
+            <div id="seattleTime">Seattle, WA</div>
+            <div>© 2026 Dipkamal Bhusal</div>
+            <div class="footer-disclaimer">Personal views expressed here are my own.</div>
+          </div>
+        </footer>
+      </div>
     </section>
+  </main>
 
-
-   <section id="blogs" class="home-section wg-collection">
-      <div class="container col-lg-8">
-      <div class="home-section-bg"></div>
-      <div class="container">
-        <div class="row">
-          <div
-            class="section-heading col-12 col-lg-4 mb-3 mb-lg-0 d-flex flex-column align-items-center align-items-lg-start">
-            <h1 class="mb-0">Blogs</h1>
-          </div>
-          <div class="col-12 col-lg-8">
-    
-            <div class="card-simple view-card">
-              <div><span class="article-date article-metadata">Dec 25, 2024</span>
-              </div>
-              <div class="paper-title mb-1 mt-3"><a href="blogs/new_paper.html">Interesting research papers</a></div>
-              <div class="article-style">
-                <p>A summary of interesting papers I have come across. I will try to update this page frequently.</p>
-              <img src="assets/images/blogs/phd.png" alt="papers summary" style="width:100%; max-width: 100%; display:block; margin:auto;">
-              </div>
-            </div>
-
-            <div class="card-simple view-card">
-              <div><span class="article-date article-metadata">Oct 4, 2024</span>
-              </div>
-              <div class="paper-title mb-1 mt-3"><a href="blogs/understanding_transformer.html">Understanding Attention and Transformer</a></div>
-              <div class="article-style">
-                <p>A note on understanding attention and transformer.</p>
-              <img src="assets/images/blogs/transformer/transformer2.png" alt="Transformer and attention" style="width:100%; max-width: 100%; display:block; margin:auto;">
-              </div>
-            </div>
-
-            <div class="card-simple view-card">
-              <div><span class="article-date article-metadata">Oct 4, 2024</span>
-              </div>
-              <div class="paper-title mb-1 mt-3"><a href="blogs/understanding_NMF.html">Understanding Non-negative matrix factorization</a></div>
-              <div class="article-style">
-                <p>A note on understanding non-negative matrix factorization.</p>
-              <img src="assets/images/blogs/nmf/nmf.png" alt="NMF" style="width:100%; max-width: 100%; display:block; margin:auto;">
-              </div>
-            </div>
-
-            <div class="card-simple view-card">
-              <div><span class="article-date article-metadata">Oct 4, 2022</span>
-              </div>
-              <div class="paper-title mb-1 mt-3"><a href="blogs/my_startup_story.html">My startup experience in Nepal</a></div>
-              <div class="article-style">
-                <p>My startup experience</p>
-              <img src="assets/images/blogs/paaila/featured.jpeg" alt="Paaila story" style="width:100%; max-width: 100%; display:block; margin:auto;">
-              </div>
-            </div>
-              <div class="card-simple view-card">
-              <div><span class="article-date article-metadata">Oct 4, 2022</span>
-              </div>
-              <div class="paper-title mb-1 mt-3"><a href="blogs/xai_intro.html">Beginner's guide to XAI</a></div>
-              <div class="article-style">
-                <p>A gentle introduction to explainable artificial intelligence </p>
-              <img src="assets/images/blogs/pasa.png" alt="XAI review" style="width:100%; max-width: 100%; display:block; margin:auto;">
-              </div>
-            </div>
-
-            <div class="card-simple view-card">
-              <div><span class="article-date article-metadata">Oct 4, 2022</span>
-              </div>
-              <div class="paper-title mb-1 mt-3"><a href="blogs/knn.html">kNN and Curse of Dimensionality</a></div>
-              <div class="article-style">
-                <p> A notes on curse of dimensionality with KNN </p>
-              <img src="assets/images/blogs/knn.png" alt="XAI review" style="width:100%; max-width: 100%; display:block; margin:auto;">
-              </div>
-            </div>
-
-            <div class="card-simple view-card">
-              <div><span class="article-date article-metadata">Sept 4, 2022</span>
-              </div>
-              <div class="paper-title mb-1 mt-3"><a href="blogs/regularization.html">Understanding L1 and L2 regularization</a></div>
-              <div class="article-style">
-                <p> A notes on regularizing deep learning models </p>
-              <img src="assets/images/blogs/regularize.jpeg" alt="L1 L2 regularization" style="width:100%; max-width: 100%; display:block; margin:auto;">
-              </div>
-            </div>
-
-        </div>
-        </div>
-      </div>
-    </div>
-    </div>
-    </section> 
-    
- 
-  <script src="assets/vendor-bundle.min.d26509351aa0ff874abbee824e982e9b.js"></script>
-  <script id="search-hit-fuse-template" type="text/x-template">
-    <div class="search-hit" id="summary-{{key}}">
-      <div class="search-hit-content">
-        <div class="search-hit-name">
-          <a href="{{relpermalink}}">{{title}}</a>
-          <div class="article-metadata search-hit-type">{{type}}</div>
-          <p class="search-hit-description">{{snippet}}</p>
-        </div>
-      </div>
-    </div>
-  </script>
-  <script src="assets/fuse.min.js"
-    integrity="sha512-o38bmzBGX+hD3JHWUFCDA09btWaqrNmoJ3RXLlrysA7PP01Kgs4UlE4MhelE1v5dJR3+cxlR4qQlotsW7jKsnw=="
-    crossorigin="anonymous"></script>
-  <script src="assets/jquery.mark.min.js"
-    integrity="sha512-mhbv5DqBMgrWL+32MmsDOt/OAvqr/cHimk6B8y/bx/xS88MVkYGPiVv2ixKVrkywF2qHplNRUvFsAHUdxZ3Krg=="
-    crossorigin="anonymous"></script>
-  <script id="page-data" type="application/json">{"use_headroom":false}</script>
-  <script src="assets/wowchemy.min.e8ee06ba8371980ffde659871dd593b0.js"></script>
-  <div id="modal" class="modal fade" role="dialog">
-    <div class="modal-dialog">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h5 class="modal-title">Cite</h5><button type="button" class="close" data-dismiss="modal" aria-label="Close">
-            <span aria-hidden="true">×</span></button>
-        </div>
-        <div class="modal-body">
-          <pre><code></code></pre>
-        </div>
-        <div class="modal-footer"><a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank"><i
-              class="fas fa-copy"></i> Copy</a>
-          <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank"><i
-              class="fas fa-download"></i> Download</a>
-          <div id="modal-error"></div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- <script src="assets/wowchemy-publication.68f8d7090562ca65fc6d3cb3f8f2d2cb.js" type="module"></script><iframe
-    id="netlify-identity-widget" title="Netlify identity widget"
-    style="position: fixed; top: 0; left: 0; border: none; width: 100%; height: 100%; overflow: visible; background: transparent; display: none; z-index: 99; "
-    src="assets/a.html"></iframe> -->
-</div>
-<footer>
-  <div class="container">
-    <p>&copy; 2024 Dipkamal Bhusal. All rights reserved.</p>
-  </div>
-</footer>
+  <script src="publications-data.js" defer></script>
+  <script src="script.js" defer></script>
 </body>
-
 </html>
